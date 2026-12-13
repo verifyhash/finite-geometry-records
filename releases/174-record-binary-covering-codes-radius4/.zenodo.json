@@ -1,0 +1,29 @@
+{
+  "title": "New Binary Linear Covering Codes of Radius 4 and 3-Saturating Sets in PG(r - 1, 2)",
+  "upload_type": "software",
+  "description": "Explicit 16-subset (4, 2)-partition of C_OK2 ([19, 8, 3]_2 4, 2) yielding an explicit [670, 639, 3]_2 4, 3 covering code via Construction QM_1^4 (l_2(31, 4) <= 670, improving the 2025/2026 record 690 by 20 and the 1994 bound 701 by 31), an explicit [334, 307, 3]_2 4, 3 code at r = 27, and an infinite family for r = 4t + 3 >= 51.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.2.0",
+  "keywords": [
+    "covering codes",
+    "binary linear codes",
+    "covering radius 4",
+    "saturating sets",
+    "projective geometry",
+    "qm-concatenating construction"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-binary-covering-codes-radius4/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "release_id": 174,
+  "title": "New Binary Linear Covering Codes of Radius 4 and 3-Saturating Sets in PG(r - 1, 2)",
+  "base_partition": {
+    "code": "[19, 8, 3]_2 4, 2",
+    "r": 11,
+    "n": 19,
+    "ell": 2,
+    "p": 16,
+    "file": "codes/r11_n19_partition_4_2_p16.json"
+  },
+  "codes": [
+    {
+      "name": "C_OK2_base",
+      "r": 11,
+      "n": 19,
+      "k": 8,
+      "d": 3,
+      "R": 4,
+      "ell": 2,
+      "p_upper_bound": 16,
+      "ball_volume_R4": 5036,
+      "ball_volume_R3": 1160,
+      "syndrome_space": 2048,
+      "density": 2.458984,
+      "file": "codes/r11_n19_H_OK2.txt",
+      "r3_uncovered_syndromes": 1067
+    },
+    {
+      "name": "QM1_4_m4_r27",
+      "r": 27,
+      "n": 334,
+      "k": 307,
+      "d": 3,
+      "R": 4,
+      "ell": 3,
+      "p_upper_bound": 50,
+      "ball_volume_R4": 515477231,
+      "ball_volume_R3": 6210230,
+      "syndrome_space": 134217728,
+      "density": 3.840605,
+      "file": "codes/r27_n334_H.txt",
+      "qm_m": 4,
+      "gf2m_primitive_poly_hex": "0x13"
+    },
+    {
+      "name": "QM1_4_m5_r31",
+      "r": 31,
+      "n": 670,
+      "k": 639,
+      "d": 3,
+      "R": 4,
+      "ell": 3,
+      "p_upper_bound": 50,
+      "ball_volume_R4": 8371442971,
+      "ball_volume_R3": 50127726,
+      "syndrome_space": 2147483648,
+      "density": 3.898257,
+      "file": "codes/r31_n670_H.txt",
+      "qm_m": 5,
+      "gf2m_primitive_poly_hex": "0x25",
+      "prior_n": 690,
+      "delta": 20,
+      "prior_density": 4.385354,
+      "prior_ref": "Davydov, Marcugini, Pambianco (arXiv:2511.02542 / IEEE Trans. Inform. Theory 2026, Theorem 9.2); prior 1994 bound 701 by Davydov & Drozhzhina-Labinskaya (IEEE Trans. Inform. Theory 40(4), 1994)"
+    }
+  ],
+  "derived_constructions": {
+    "QM2_4_sporadic": [
+      {
+        "r": 35,
+        "m": 6,
+        "n": 1341,
+        "c_plus_1": 23
+      },
+      {
+        "r": 39,
+        "m": 7,
+        "n": 2685,
+        "c_plus_1": 44
+      },
+      {
+        "r": 43,
+        "m": 8,
+        "n": 5373,
+        "c_plus_1": 87
+      },
+      {
+        "r": 47,
+        "m": 9,
+        "n": 10749,
+        "c_plus_1": 172
+      }
+    ],
+    "QM3_4_infinite_family": {
+      "codimension": "r = 4t + 3 >= 51 (m' >= 6 from [334, 307, 3]_2 4, 3 with p(H_27, 3) <= 50)",
+      "length_formula": "n = 335 * 2^((r - 27)/4) - 1",
+      "asymptotic_density": 3.909832,
+      "first_member": {
+        "r": 51,
+        "n": 21439
+      }
+    }
+  }
+}

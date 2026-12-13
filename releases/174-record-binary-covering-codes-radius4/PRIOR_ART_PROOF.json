@@ -1,0 +1,13 @@
+{
+  "verified_at_utc": "2026-12-13T15:05:28Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "l2(31,4) <= 690, from Davydov, Marcugini, Pambianco, arXiv:2511.02542 (2025) / IEEE Trans. Inform. Theory 2026, Theorem 9.2. They built it with Construction QM_4^4 (m=5) from C_OK2, treated as a [19,8,3]_2 4,1 code with p(H,1)<=19 (https://arxiv.org/abs/2511.02542). That paper improved the 1994 bound of 701 by Davydov & Drozhzhina-Labinskaya (IEEE TIT 40(4), 1994). Neither 2511.02542 nor 2609.16078 states C_OK2 is a (4,2) object or gives any r=31 radius-4 bound below 690. They also give no r=4t+3 family.",
+  "sources_checked": [
+    "https://arxiv.org/abs/2511.02542 (Davydov–Marcugini–Pambianco, New upper bounds for binary linear covering codes; Thm 2.2/9.2: l2(31,4)<=690, prior 701; Thm 8.1 QM_1^4..QM_3^4 statements; C_OK2 treated only as a (4,1) code with p<=19)",
+    "https://arxiv.org/html/2511.02542v1",
+    "https://arxiv.org/abs/2609.16078 (Davydov–Marcugini–Pambianco–Wu 2026, Further results on binary linear covering codes and saturating sets; R=2,3 only, no radius-4 bound for r=27/31)",
+    "https://manuscript.isc.ac/Inventory/49/1205883.htm (Davydov & Drozhzhina-Labinskaya 1994 IEEE TIT 40(4), tables r<=64, R<=4; DOI 10.1109/18.335937)",
+    "https://link.springer.com/article/10.1007/s10623-019-00649-2 (DMP, covering codes of radius R codimension tR and tR+R/2)",
+    "https://arxiv.org/abs/1712.07078 (Davydov et al., tables of short covering codes, R=3)"
+  ]
+}
