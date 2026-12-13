@@ -1,0 +1,13 @@
+{
+  "verified_at_utc": "2026-12-13T13:40:44Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Davydov, Marcugini, Pambianco, Wu, arXiv:2609.16078v2 (Oct 2026), Table 7.1 (R=3). It lists ℓ2(12,3) ≤ 37 (density 2.06885, (3,0)-partition with p(0)=18), ℓ2(13,3) ≤ 52 (density 2.86609, Kaikkonen–Rosendahl 2003), ℓ2(24,3) ≤ 618 (density 2.34477) and ℓ2(27,3) ≤ 1215 (density 2.22726), both from Davydov–Drozhzhina-Labinskaya 1994. No public source I found reaches n ≤ 36, 51, 617 or 1214 at these codimensions.",
+  "sources_checked": [
+    "https://arxiv.org/abs/2609.16078 (Davydov, Marcugini, Pambianco, Wu, 'Further results on binary linear covering codes and saturating sets in projective spaces', v2 Oct 2026; Table 7.1 R=3: r=12 n=37 p(0)=18, r=13 n=52, r=24 n=618, r=27 n=1215)",
+    "https://arxiv.org/html/2609.16078v2",
+    "https://arxiv.org/abs/2511.02542 (Davydov, Marcugini, Pambianco, 'New upper bounds for binary linear covering codes', 2025)",
+    "https://arxiv.org/abs/2305.11955 (New bounds for covering codes of radius 3 and codimension 3t+1)",
+    "https://arxiv.org/abs/2310.02715 (Further results on covering codes with radius R and codimension tR+1)",
+    "https://arxiv.org/abs/1712.07078 (Bartoli, Davydov, Marcugini, Pambianco, tables for R=3 codim 4,5, q-ary)"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "New Binary Linear Covering Codes of Radius 3 and 2-Saturating Sets in PG(r-1, 2)",
+  "upload_type": "software",
+  "description": "Explicit locally optimal binary linear covering codes [36,24,4]_2 3 (with a 17-subset (3,0)-partition) and [50,37,3]_2 3 improving the length function l_2(r,3) = s_2(r-1,2) at r=12 (36 vs 37), r=13 (50 vs 52), and via Construction QM_2^3 at r=24 (591 vs 618) and r=27 (1183 vs 1215).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.1.0",
+  "keywords": [
+    "covering codes",
+    "binary linear codes",
+    "covering radius 3",
+    "length function",
+    "2-saturating sets",
+    "projective geometry",
+    "q^m-concatenating construction"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-binary-covering-codes-radius3/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
