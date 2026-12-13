@@ -1,0 +1,217 @@
+{
+  "schema_version": "1.0",
+  "release_id": "167",
+  "slug": "record-m3-pg6-4general-sets-d5-codes",
+  "codetables_snapshot_date": "2026-12-13",
+  "total_codetables_entries_improved": 22,
+  "constructions": [
+    {
+      "key": "pg6_7_n76",
+      "file": "codes/pg6_7_n76.json",
+      "space": "PG(6, 7)",
+      "code_parameters": "[76, 69, 5]_7",
+      "oa_parameters": "OA(7^7, 76, 7, 4)",
+      "N": 6,
+      "q": 7,
+      "n": 76,
+      "k": 69,
+      "r": 7,
+      "d": 5,
+      "projective_space_size": 137257,
+      "quadruples_verified": 1282975,
+      "secant_points_distinct": 17100,
+      "is_complete_4general": true,
+      "uncovered_external_points": 0,
+      "codetables_prev_n": 70,
+      "codetables_live_d_at_n": "4-6",
+      "rao_ub_n": 214,
+      "delta_over_codetables": 6,
+      "codetables_prev_ref": "Y. Edel (Ed, last modified 2008-01-21) in Grassl codetables.de",
+      "shortened_codes": [
+        {
+          "n": 75,
+          "k": 68,
+          "d": 5,
+          "codetables_lb": 4,
+          "codetables_ub": 6
+        },
+        {
+          "n": 74,
+          "k": 67,
+          "d": 5,
+          "codetables_lb": 4,
+          "codetables_ub": 6
+        },
+        {
+          "n": 73,
+          "k": 66,
+          "d": 5,
+          "codetables_lb": 4,
+          "codetables_ub": 6
+        },
+        {
+          "n": 72,
+          "k": 65,
+          "d": 5,
+          "codetables_lb": 4,
+          "codetables_ub": 6
+        },
+        {
+          "n": 71,
+          "k": 64,
+          "d": 5,
+          "codetables_lb": 4,
+          "codetables_ub": 6
+        }
+      ]
+    },
+    {
+      "key": "pg6_8_n88",
+      "file": "codes/pg6_8_n88.json",
+      "space": "PG(6, 8)",
+      "code_parameters": "[88, 81, 5]_8",
+      "oa_parameters": "OA(8^7, 88, 8, 4)",
+      "N": 6,
+      "q": 8,
+      "n": 88,
+      "k": 81,
+      "r": 7,
+      "d": 5,
+      "projective_space_size": 299593,
+      "quadruples_verified": 2331890,
+      "secant_points_distinct": 26796,
+      "is_complete_4general": true,
+      "uncovered_external_points": 0,
+      "codetables_prev_n": 81,
+      "codetables_live_d_at_n": "4-6",
+      "rao_ub_n": 292,
+      "delta_over_codetables": 7,
+      "codetables_prev_ref": "M. Grassl (Gra, last modified 2007-05-02) in Grassl codetables.de",
+      "shortened_codes": [
+        {
+          "n": 87,
+          "k": 80,
+          "d": 5,
+          "codetables_lb": 4,
+          "codetables_ub": 6
+        },
+        {
+          "n": 86,
+          "k": 79,
+          "d": 5,
+          "codetables_lb": 4,
+          "codetables_ub": 6
+        },
+        {
+          "n": 85,
+          "k": 78,
+          "d": 5,
+          "codetables_lb": 4,
+          "codetables_ub": 6
+        },
+        {
+          "n": 84,
+          "k": 77,
+          "d": 5,
+          "codetables_lb": 4,
+          "codetables_ub": 6
+        },
+        {
+          "n": 83,
+          "k": 76,
+          "d": 5,
+          "codetables_lb": 4,
+          "codetables_ub": 6
+        },
+        {
+          "n": 82,
+          "k": 75,
+          "d": 5,
+          "codetables_lb": 4,
+          "codetables_ub": 6
+        }
+      ]
+    },
+    {
+      "key": "pg6_9_n105",
+      "file": "codes/pg6_9_n105.json",
+      "space": "PG(6, 9)",
+      "code_parameters": "[105, 98, 5]_9",
+      "oa_parameters": "OA(9^7, 105, 9, 4)",
+      "N": 6,
+      "q": 9,
+      "n": 105,
+      "k": 98,
+      "r": 7,
+      "d": 5,
+      "projective_space_size": 597871,
+      "quadruples_verified": 4780230,
+      "secant_points_distinct": 43680,
+      "is_complete_4general": true,
+      "uncovered_external_points": 0,
+      "codetables_prev_n": 96,
+      "codetables_live_d_at_n": "4-6",
+      "rao_ub_n": 386,
+      "delta_over_codetables": 9,
+      "codetables_prev_ref": "Y. Edel, Extending and lengthening BCH-codes, preprint 971007 (Ed2, last modified 2003-10-27) in Grassl codetables.de",
+      "shortened_codes": [
+        {
+          "n": 104,
+          "k": 97,
+          "d": 5,
+          "codetables_lb": 4,
+          "codetables_ub": 6
+        },
+        {
+          "n": 103,
+          "k": 96,
+          "d": 5,
+          "codetables_lb": 4,
+          "codetables_ub": 6
+        },
+        {
+          "n": 102,
+          "k": 95,
+          "d": 5,
+          "codetables_lb": 4,
+          "codetables_ub": 6
+        },
+        {
+          "n": 101,
+          "k": 94,
+          "d": 5,
+          "codetables_lb": 4,
+          "codetables_ub": 6
+        },
+        {
+          "n": 100,
+          "k": 93,
+          "d": 5,
+          "codetables_lb": 4,
+          "codetables_ub": 6
+        },
+        {
+          "n": 99,
+          "k": 92,
+          "d": 5,
+          "codetables_lb": 4,
+          "codetables_ub": 6
+        },
+        {
+          "n": 98,
+          "k": 91,
+          "d": 5,
+          "codetables_lb": 4,
+          "codetables_ub": 6
+        },
+        {
+          "n": 97,
+          "k": 90,
+          "d": 5,
+          "codetables_lb": 4,
+          "codetables_ub": 6
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical artifacts, please cite this release."
+title: "Explicit Complete 4-General Sets in PG(6, 7), PG(6, 8), and PG(6, 9): New Distance-5 Linear Codes and Strength-4 Orthogonal Arrays"
+type: software
+authors:
+  - name: "VerifyHash"
+version: "1.0.0"
+date-released: "2026-12-13"
+license: MIT
+repository-code: "https://github.com/verifyhash/finite-geometry-records"
+doi: "10.5281/zenodo.25154894"

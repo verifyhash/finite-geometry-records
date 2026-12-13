@@ -1,0 +1,10 @@
+# VerifyHash — Constructive Projective Caps, Covering Codes & Finite Geometry World Records
+
+Independently verified constructive mathematical & cryptographic releases by [VerifyHash](https://verifyhash.com).
+Each subdirectory under `releases/` is **100% self-contained and immutable**, carrying its own standalone verifier, `PRIOR_ART_PROOF.json`, `SHA256SUMS`, and independent Bitcoin mainnet OpenTimestamps (`SHA256SUMS.ots`) proof.
+
+## Releases
+
+| Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
+| :---: | :---: | :--- | :--- | :--- |
+| `v1.0.0` | `2026-12-13T12:57:52Z` | **Explicit Complete 4-General Sets in PG(6, 7), PG(6, 8), and PG(6, 9): New Distance-5 Linear Codes and Strength-4 Orthogonal Arrays** | [`10.5281/zenodo.25154894`](https://doi.org/10.5281/zenodo.25154894) | [`releases/167-record-m3-pg6-4general-sets-d5-codes/`](releases/167-record-m3-pg6-4general-sets-d5-codes/) |

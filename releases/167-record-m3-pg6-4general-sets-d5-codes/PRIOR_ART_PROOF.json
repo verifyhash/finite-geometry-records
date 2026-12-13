@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-12-13T12:57:52Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "The best prior results are the live codetables.de lower bounds for d=5 at redundancy 7. For F_7 the best was [70,63,5]_7 (Edel, 'Ed', modified 2008-01-21). For F_8 it was [81,74,5]_8 (Grassl, 'Gra', 2007-05-02). For F_9 it was [96,89,5]_9 (Edel, 'Ed2', preprint 971007 / Bierbrauer-Edel FFA 1997, modified 2003-10-27). At the claimed lengths [71..76]_7, [82..88]_8 and [97..105]_9 the live entries show d=4..6. I fetched all nine boundary pages and confirmed each. In the 4-general-set literature (Pavese 2025; the PG(n,4) climb paper, 2026; (r,s)-sets in PG(13,q)) I found no explicit PG(6,q) construction for q=7,8,9 at or above 76/88/105.",
+  "sources_checked": [
+    "https://www.codetables.de/BKLC/BKLC.php?q=7&n=70&k=63 (LB d=5, 'Ed', 2008-01-21); also q=7 n=71 k=64 and n=76 k=69 (d=4..6)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=8&n=81&k=74 (LB d=5, 'Gra', 2007-05-02); also q=8 n=82 k=75 and n=88 k=81 (d=4..6)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=9&n=96&k=89 (LB d=5, 'Ed2', 2003-10-27); also q=9 n=97 k=90 and n=105 k=98 (d=4..6)",
+    "https://arxiv.org/pdf/2305.13838 (F. Pavese, On 4-general sets in finite projective spaces, J. Algebraic Combin. 2025)",
+    "https://arxiv.org/pdf/2610.03272 (The climb problem for 4-general sets in PG(n,4), 2026)",
+    "https://mathi.uni-heidelberg.de/%7eyves/Papers/BCH.pdf (Bierbrauer-Edel, Extending and lengthening BCH-codes, FFA 3 (1997))",
+    "https://arxiv.org/pdf/2605.22289 ((r,s)-sets from Desarguesian ovoids: 4-general sets in PG(13,q), not comparable)",
+    "https://arxiv.org/pdf/2611.14433 (New linear codes over GF(7), GF(8), GF(9) from quasi-cyclic codes: high-d codes, not d=5/r=7)",
+    "https://mathi.uni-heidelberg.de/%7eyves/Papers/RCap.pdf (Edel cap papers, not 4-general in PG(6,q))"
+  ]
+}
