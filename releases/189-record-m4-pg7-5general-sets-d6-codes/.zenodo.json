@@ -1,0 +1,31 @@
+{
+  "title": "Explicit 5-General Sets in PG(7, 7), PG(7, 8), and PG(7, 9): New Distance-6 Linear Codes and Strength-5 Orthogonal Arrays",
+  "upload_type": "software",
+  "description": "Three explicit, independently verified 5-general sets (m_4-sets) in PG(7, 7) (n=57), PG(7, 8) (n=72), and PG(7, 9) (n=89), yielding [57, 49, 6]_7, [72, 64, 6]_8, and [89, 81, 6]_9 linear codes and dual strength-5 orthogonal arrays OA(7^8, 57, 7, 5), OA(8^8, 72, 8, 5), and OA(9^8, 89, 9, 5). Strictly improves 21 live codetables.de lower bounds (from 2001-2007), including 13 exact upper-bound closures matching d = 6.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.3.0",
+  "keywords": [
+    "finite geometry",
+    "projective space",
+    "5-general sets",
+    "linear codes",
+    "distance 6",
+    "orthogonal arrays",
+    "strength 5",
+    "codetables"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-m4-pg7-5general-sets-d6-codes/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

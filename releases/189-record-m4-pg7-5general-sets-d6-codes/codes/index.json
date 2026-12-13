@@ -1,0 +1,490 @@
+{
+  "schema_version": "1.0",
+  "release_id": "189",
+  "slug": "record-m4-pg7-5general-sets-d6-codes",
+  "codetables_snapshot_date": "2026-12-13",
+  "total_codetables_entries_improved": 21,
+  "total_ub_closures": 13,
+  "constructions": [
+    {
+      "key": "pg7_7_n57",
+      "file": "codes/pg7_7_n57.json",
+      "space": "PG(7, 7)",
+      "code_parameters": "[57, 49, 6]_7",
+      "oa_parameters": "OA(7^8, 57, 7, 5)",
+      "N": 7,
+      "q": 7,
+      "n": 57,
+      "k": 49,
+      "r": 8,
+      "d": 6,
+      "hyperplane_size": 43,
+      "affine_size": 14,
+      "projective_space_size": 960800,
+      "quintuples_certified": 4187106,
+      "secant_points_distinct": 9576,
+      "plane_combinations_verified": 1053360,
+      "codetables_prev_n": 50,
+      "codetables_live_d_at_n": "5-6",
+      "full_code_ub_closure": true,
+      "ub_closures_count": 2,
+      "rao_ub_n": 215,
+      "delta_over_codetables": 7,
+      "codetables_prev_ref": "M. Grassl (inverse shortening, last modified 2006-04-25) in codetables.de",
+      "improved_entries": [
+        {
+          "n": 51,
+          "k": 43,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 7,
+          "codetables_last_modified": "2005-04-08",
+          "ub_closure": false,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=7&n=51&k=43"
+        },
+        {
+          "n": 52,
+          "k": 44,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 7,
+          "codetables_last_modified": "2005-04-11",
+          "ub_closure": false,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=7&n=52&k=44"
+        },
+        {
+          "n": 53,
+          "k": 45,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 7,
+          "codetables_last_modified": "2005-04-11",
+          "ub_closure": false,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=7&n=53&k=45"
+        },
+        {
+          "n": 54,
+          "k": 46,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 7,
+          "codetables_last_modified": "2006-10-11",
+          "ub_closure": false,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=7&n=54&k=46"
+        },
+        {
+          "n": 55,
+          "k": 47,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 7,
+          "codetables_last_modified": "2006-10-11",
+          "ub_closure": false,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=7&n=55&k=47"
+        },
+        {
+          "n": 56,
+          "k": 48,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 6,
+          "codetables_last_modified": "2007-02-05",
+          "ub_closure": true,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=7&n=56&k=48"
+        },
+        {
+          "n": 57,
+          "k": 49,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 6,
+          "codetables_last_modified": "2007-02-05",
+          "ub_closure": true,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=7&n=57&k=49"
+        }
+      ],
+      "shortened_codes": [
+        {
+          "n": 56,
+          "k": 48,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 6,
+          "codetables_last_modified": "2007-02-05",
+          "ub_closure": true,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=7&n=56&k=48"
+        },
+        {
+          "n": 55,
+          "k": 47,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 7,
+          "codetables_last_modified": "2006-10-11",
+          "ub_closure": false,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=7&n=55&k=47"
+        },
+        {
+          "n": 54,
+          "k": 46,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 7,
+          "codetables_last_modified": "2006-10-11",
+          "ub_closure": false,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=7&n=54&k=46"
+        },
+        {
+          "n": 53,
+          "k": 45,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 7,
+          "codetables_last_modified": "2005-04-11",
+          "ub_closure": false,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=7&n=53&k=45"
+        },
+        {
+          "n": 52,
+          "k": 44,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 7,
+          "codetables_last_modified": "2005-04-11",
+          "ub_closure": false,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=7&n=52&k=44"
+        },
+        {
+          "n": 51,
+          "k": 43,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 7,
+          "codetables_last_modified": "2005-04-08",
+          "ub_closure": false,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=7&n=51&k=43"
+        }
+      ]
+    },
+    {
+      "key": "pg7_8_n72",
+      "file": "codes/pg7_8_n72.json",
+      "space": "PG(7, 8)",
+      "code_parameters": "[72, 64, 6]_8",
+      "oa_parameters": "OA(8^8, 72, 8, 5)",
+      "N": 7,
+      "q": 8,
+      "n": 72,
+      "k": 64,
+      "r": 8,
+      "d": 6,
+      "hyperplane_size": 57,
+      "affine_size": 15,
+      "projective_space_size": 2396745,
+      "quintuples_certified": 13991544,
+      "secant_points_distinct": 17892,
+      "plane_combinations_verified": 2922360,
+      "codetables_prev_n": 64,
+      "codetables_live_d_at_n": "5-6",
+      "full_code_ub_closure": true,
+      "ub_closures_count": 5,
+      "rao_ub_n": 293,
+      "delta_over_codetables": 8,
+      "codetables_prev_ref": "M. Grassl (inverse shortening, last modified 2006-08-24) in codetables.de",
+      "improved_entries": [
+        {
+          "n": 65,
+          "k": 57,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 7,
+          "codetables_last_modified": "2001-12-17",
+          "ub_closure": false,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=8&n=65&k=57"
+        },
+        {
+          "n": 66,
+          "k": 58,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 7,
+          "codetables_last_modified": "2001-12-17",
+          "ub_closure": false,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=8&n=66&k=58"
+        },
+        {
+          "n": 67,
+          "k": 59,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 7,
+          "codetables_last_modified": "2001-12-17",
+          "ub_closure": false,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=8&n=67&k=59"
+        },
+        {
+          "n": 68,
+          "k": 60,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 6,
+          "codetables_last_modified": "2001-12-17",
+          "ub_closure": true,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=8&n=68&k=60"
+        },
+        {
+          "n": 69,
+          "k": 61,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 6,
+          "codetables_last_modified": "2001-12-17",
+          "ub_closure": true,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=8&n=69&k=61"
+        },
+        {
+          "n": 70,
+          "k": 62,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 6,
+          "codetables_last_modified": "2001-12-17",
+          "ub_closure": true,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=8&n=70&k=62"
+        },
+        {
+          "n": 71,
+          "k": 63,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 6,
+          "codetables_last_modified": "2001-12-17",
+          "ub_closure": true,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=8&n=71&k=63"
+        },
+        {
+          "n": 72,
+          "k": 64,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 6,
+          "codetables_last_modified": "2001-12-17",
+          "ub_closure": true,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=8&n=72&k=64"
+        }
+      ],
+      "shortened_codes": [
+        {
+          "n": 71,
+          "k": 63,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 6,
+          "codetables_last_modified": "2001-12-17",
+          "ub_closure": true,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=8&n=71&k=63"
+        },
+        {
+          "n": 70,
+          "k": 62,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 6,
+          "codetables_last_modified": "2001-12-17",
+          "ub_closure": true,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=8&n=70&k=62"
+        },
+        {
+          "n": 69,
+          "k": 61,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 6,
+          "codetables_last_modified": "2001-12-17",
+          "ub_closure": true,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=8&n=69&k=61"
+        },
+        {
+          "n": 68,
+          "k": 60,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 6,
+          "codetables_last_modified": "2001-12-17",
+          "ub_closure": true,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=8&n=68&k=60"
+        },
+        {
+          "n": 67,
+          "k": 59,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 7,
+          "codetables_last_modified": "2001-12-17",
+          "ub_closure": false,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=8&n=67&k=59"
+        },
+        {
+          "n": 66,
+          "k": 58,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 7,
+          "codetables_last_modified": "2001-12-17",
+          "ub_closure": false,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=8&n=66&k=58"
+        },
+        {
+          "n": 65,
+          "k": 57,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 7,
+          "codetables_last_modified": "2001-12-17",
+          "ub_closure": false,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=8&n=65&k=57"
+        }
+      ]
+    },
+    {
+      "key": "pg7_9_n89",
+      "file": "codes/pg7_9_n89.json",
+      "space": "PG(7, 9)",
+      "code_parameters": "[89, 81, 6]_9",
+      "oa_parameters": "OA(9^8, 89, 9, 5)",
+      "N": 7,
+      "q": 9,
+      "n": 89,
+      "k": 81,
+      "r": 8,
+      "d": 6,
+      "hyperplane_size": 73,
+      "affine_size": 16,
+      "projective_space_size": 5380840,
+      "quintuples_certified": 41507642,
+      "secant_points_distinct": 31328,
+      "plane_combinations_verified": 7268096,
+      "codetables_prev_n": 83,
+      "codetables_live_d_at_n": "5-6",
+      "full_code_ub_closure": true,
+      "ub_closures_count": 6,
+      "rao_ub_n": 387,
+      "delta_over_codetables": 6,
+      "codetables_prev_ref": "M. Grassl (inverse shortening, last modified 2006-05-03) in codetables.de",
+      "improved_entries": [
+        {
+          "n": 84,
+          "k": 76,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 6,
+          "codetables_last_modified": "2001-12-17",
+          "ub_closure": true,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=9&n=84&k=76"
+        },
+        {
+          "n": 85,
+          "k": 77,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 6,
+          "codetables_last_modified": "2001-12-17",
+          "ub_closure": true,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=9&n=85&k=77"
+        },
+        {
+          "n": 86,
+          "k": 78,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 6,
+          "codetables_last_modified": "2001-12-17",
+          "ub_closure": true,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=9&n=86&k=78"
+        },
+        {
+          "n": 87,
+          "k": 79,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 6,
+          "codetables_last_modified": "2001-12-17",
+          "ub_closure": true,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=9&n=87&k=79"
+        },
+        {
+          "n": 88,
+          "k": 80,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 6,
+          "codetables_last_modified": "2001-12-17",
+          "ub_closure": true,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=9&n=88&k=80"
+        },
+        {
+          "n": 89,
+          "k": 81,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 6,
+          "codetables_last_modified": "2001-12-17",
+          "ub_closure": true,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=9&n=89&k=81"
+        }
+      ],
+      "shortened_codes": [
+        {
+          "n": 88,
+          "k": 80,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 6,
+          "codetables_last_modified": "2001-12-17",
+          "ub_closure": true,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=9&n=88&k=80"
+        },
+        {
+          "n": 87,
+          "k": 79,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 6,
+          "codetables_last_modified": "2001-12-17",
+          "ub_closure": true,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=9&n=87&k=79"
+        },
+        {
+          "n": 86,
+          "k": 78,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 6,
+          "codetables_last_modified": "2001-12-17",
+          "ub_closure": true,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=9&n=86&k=78"
+        },
+        {
+          "n": 85,
+          "k": 77,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 6,
+          "codetables_last_modified": "2001-12-17",
+          "ub_closure": true,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=9&n=85&k=77"
+        },
+        {
+          "n": 84,
+          "k": 76,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 6,
+          "codetables_last_modified": "2001-12-17",
+          "ub_closure": true,
+          "url": "https://www.codetables.de/BKLC/BKLC.php?q=9&n=84&k=76"
+        }
+      ]
+    }
+  ]
+}

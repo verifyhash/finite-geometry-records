@@ -1,0 +1,24 @@
+{
+  "verified_at_utc": "2026-12-13T22:28:41Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Grassl's codetables.de (fetched live 2026-12-13): the longest redundancy-8 distance-6 codes listed are [50,42,6]_7 (2006-04-25), [64,56,6]_8 (2006-08-24) and [83,75,6]_9 (2006-05-03). The claimed top entries [57,49]_7, [72,64]_8, [89,81]_9 are all listed as d = 5-6, and the lower endpoints [51,43]_7 and [65,57]_8 as d = 5-7. No paper, preprint or database entry found in the searches ties or beats n = 57 / 72 / 89 for [n, n-8, 6]_q.",
+  "sources_checked": [
+    "https://www.codetables.de/BKLC/BKLC.php?q=7&n=57&k=49 (live: d 5-6, last modified 2007-02-05)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=7&n=51&k=43 (live: d 5-7, 2005-04-08)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=7&n=50&k=42 (live: d 6-7, 2006-04-25, Grassl inverse shortening, ref MPa)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=8&n=72&k=64 (live: d 5-6, 2001-12-17)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=8&n=65&k=57 (live: d 5-7, 2001-12-17)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=8&n=64&k=56 (live: d 6-7, 2006-08-24)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=9&n=89&k=81 (live: d 5-6, 2001-12-17, ref Ed2)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=9&n=84&k=76 (live: d 5-6, 2001-12-17)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=9&n=83&k=75 (live: d 6-6, 2006-05-03)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=7&n=58&k=50 , https://www.codetables.de/BKLC/BKLC.php?q=8&n=73&k=65 , https://www.codetables.de/BKLC/BKLC.php?q=9&n=90&k=82 (all live d 5-6; not claimed by the release)",
+    "https://arxiv.org/pdf/2611.14433 (New linear codes over GF(7), GF(8), GF(9) from quasi-cyclic codes and Construction X, 2026 - only low-dimension k<=8 codes, no overlap)",
+    "https://link.springer.com/article/10.1007/s10801-025-01383-w and https://arxiv.org/pdf/2305.13838 (Pavese, On 4-general sets in finite projective spaces - distance-5 analogue, no 5-general PG(7,q) results for q=7,8,9)",
+    "https://arxiv.org/pdf/2610.03272 (The climb problem for 4-general sets in PG(n,4) - not comparable)",
+    "https://mathi.uni-heidelberg.de/~yves/Papers/CapSurvey.pdf (Bierbrauer-Edel cap survey - caps/3-general only)",
+    "https://mathe2.uni-bayreuth.de/axel/new_linear_codes.html (Braun-Kohnert-Wassermann new codes list - no matching entries surfaced)",
+    "http://mint.sbg.ac.at/glossary.php (MinT OA/code duality; no entry found beating the claimed OA lengths)",
+    "eprint.iacr.org / arxiv.org searches for 5-general sets, [57,49,6]_7, [72,64,6]_8, [89,81,6]_9 - no hits"
+  ]
+}
