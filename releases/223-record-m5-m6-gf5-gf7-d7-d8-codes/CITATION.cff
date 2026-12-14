@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical artifacts, please cite this release."
+title: "New Best-Known Linear Codes [34, 24, 7]_5 and [25, 15, 8]_7 (Record 6-General Set in PG(9, 5) and 7-General Set in PG(9, 7))"
+type: dataset
+authors:
+  - name: "VerifyHash"
+version: "1.5.0"
+date-released: "2026-12-14"
+license: MIT
+repository-code: "https://github.com/verifyhash/finite-geometry-records"
+doi: "10.5281/zenodo.25178905"

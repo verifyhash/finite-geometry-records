@@ -1,0 +1,114 @@
+{
+  "codes": [
+    {
+      "name": "gf5_n34_k24_d7",
+      "q": 5,
+      "n": 34,
+      "k": 24,
+      "r": 10,
+      "d": 7,
+      "geometry": "PG(9, 5)",
+      "general_set_label": "6-general set (m_5)",
+      "oa_label": "OA(5^10, 34, F_5, 6)",
+      "h_file": "codes/H_gf5_n34_k24_d7.txt",
+      "g_file": "codes/G_gf5_n34_k24_d7.txt",
+      "hyperplane_x_last_eq_0": 24,
+      "affine_x_last_ne_0": 10,
+      "cov3_projective_points": 98022,
+      "min_weight_witness": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          18,
+          2
+        ],
+        [
+          23,
+          2
+        ]
+      ],
+      "codetables_prev_d_lb": 6,
+      "codetables_d_ub": 8,
+      "codetables_prev_max_n": 33,
+      "mint_prev_max_n": 33,
+      "mint_ub_max_n": 96,
+      "codetables_url": "https://www.codetables.de/BKLC/BKLC.php?q=5&n=34&k=24",
+      "mint_url": "http://mint.sbg.ac.at/query.php?i=c&de=1&b=5&d=7&t=4"
+    },
+    {
+      "name": "gf7_n25_k15_d8",
+      "q": 7,
+      "n": 25,
+      "k": 15,
+      "r": 10,
+      "d": 8,
+      "geometry": "PG(9, 7)",
+      "general_set_label": "7-general set (m_6)",
+      "oa_label": "OA(7^10, 25, F_7, 7)",
+      "h_file": "codes/H_gf7_n25_k15_d8.txt",
+      "g_file": "codes/G_gf7_n25_k15_d8.txt",
+      "hyperplane_x_last_eq_0": 17,
+      "affine_x_last_ne_0": 8,
+      "cov3_projective_points": 84625,
+      "min_weight_witness": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          13,
+          3
+        ],
+        [
+          22,
+          6
+        ],
+        [
+          24,
+          1
+        ]
+      ],
+      "codetables_prev_d_lb": 7,
+      "codetables_d_ub": 9,
+      "codetables_prev_max_n": 24,
+      "mint_prev_max_n": 22,
+      "mint_ub_max_n": 104,
+      "codetables_url": "https://www.codetables.de/BKLC/BKLC.php?q=7&n=25&k=15",
+      "mint_url": "http://mint.sbg.ac.at/query.php?i=c&de=1&b=7&d=8&t=3"
+    }
+  ]
+}

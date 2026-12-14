@@ -1,0 +1,31 @@
+{
+  "title": "New Best-Known Linear Codes [34, 24, 7]_5 and [25, 15, 8]_7 (Record 6-General Set in PG(9, 5) and 7-General Set in PG(9, 7))",
+  "upload_type": "dataset",
+  "description": "Explicit, exhaustively machine-verified parity-check and generator matrices for two new best-known non-binary linear codes beating both Markus Grassl's CodeTables.de and the MinT database (live-verified 2026-12-14): (1) [34, 24, 7]_5 over GF(5), a 34-point 6-general set in PG(9, 5) establishing m_5(PG(9, 5)) >= 34 and linear OA(5^10, 34, F_5, 6) (improving CodeTables.de d: 6 -> 7 and max length 33 -> 34 in both CodeTables.de and MinT); and (2) [25, 15, 8]_7 over GF(7), a 25-point 7-general set in PG(9, 7) establishing m_6(PG(9, 7)) >= 25 and linear OA(7^10, 25, F_7, 7) (improving CodeTables.de d: 7 -> 8, CodeTables.de max length 24 -> 25, and MinT max length 22 -> 25). Includes standalone zero-dependency Python 3 verifier (exhaustive zero-symmetry distance certification, exact minimum-weight witnesses, and fail-closed mutation tests) and Magma verification script.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.5.0",
+  "keywords": [
+    "coding-theory",
+    "linear-codes",
+    "finite-geometry",
+    "projective-geometry",
+    "general-sets",
+    "orthogonal-arrays",
+    "codetables",
+    "minimum-distance"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/finite-geometry-records",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

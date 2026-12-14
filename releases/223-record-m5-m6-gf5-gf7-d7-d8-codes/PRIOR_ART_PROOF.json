@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-12-14T06:15:16Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "CodeTables.de (M. Grassl), checked live: [34,24]_5 has d LB=6 / UB=8 (via R. N. Daskalov's [62,53,6]_5/[46,37,6]_5 shortening and subcode chain), and [25,15]_7 has d LB=7 / UB=9 (cyclic [50,38,8]_7 → Construction B2 → shorten/puncture; Daskalov). I found no publication up to Dec 2026 (arXiv 2611.14433, 2108.08619, 2007.00604, the BKW new-codes list, or ML champion-code work) giving a [34,24,7]_5 or [25,15,8]_7 code.",
+  "sources_checked": [
+    "https://www.codetables.de/BKLC/BKLC.php?q=5&n=34&k=24 (live: [34,24]_5 LB=6 via Daskalov shortening chain, UB=8)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=7&n=25&k=15 (live: [25,15]_7 LB=7 via cyclic [50,38,8] + Construction B2 chain, UB=9)",
+    "https://arxiv.org/pdf/2611.14433 (New linear codes over GF(7), GF(8), GF(9) from QC codes and Construction X, Nov 2026: k=8 codes only, no overlap)",
+    "https://arxiv.org/pdf/2108.08619 (constacyclic code equivalence, new BKLCs e.g. [65,51,8]_5: no overlap)",
+    "https://arxiv.org/pdf/2007.00604 (quasi-twisted codes from long constacyclic codes, GF(7) tables: no overlap)",
+    "https://mathe2.uni-bayreuth.de/axel/new_linear_codes.html (Braun–Kohnert–Wassermann new linear codes list)",
+    "https://arxiv.org/abs/2512.13370 (ML-discovered champion codes, 2025/2026: toric codes, no overlap)",
+    "https://arxiv.org/abs/1212.5197 (Brown–Kasprzyk, Seven new champion linear codes: no q<=7 champions)",
+    "Daskalov & Gulliver, Bounds on minimum distance for linear codes over GF(5)/GF(7) (1999/2001): source of the current codetables LBs"
+  ]
+}
