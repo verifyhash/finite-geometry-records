@@ -1,0 +1,33 @@
+{
+  "title": "Explicit 5-General Set of Size 67 in PG(9, 4): Three Permanent Optimality Closures for Quaternary Distance-6 Linear Codes",
+  "upload_type": "software",
+  "description": "Explicit 67-point 5-general set in PG(9, 4) yielding the [67, 57, 6]_4 linear code and linear OA(4^10, 67, F_4, 5), improving live CodeTables.de and MinT max length from 64 to 67 (+3) and permanently closing three live LB==UB optimal entries ([65, 55, 6]_4, [66, 56, 6]_4, [67, 57, 6]_4) open since 2001.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.6.0",
+  "keywords": [
+    "linear codes",
+    "finite geometry",
+    "5-general sets",
+    "orthogonal arrays",
+    "PG(9",
+    "4)",
+    "GF(4)",
+    "codetables",
+    "MinT",
+    "optimality closure"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-classical-gap1-ub-closures-d6/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

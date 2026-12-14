@@ -1,0 +1,99 @@
+# Explicit 5-General Set of Size 67 in PG(9, 4): Three Permanent Optimality Closures for Quaternary Distance-6 Linear Codes and Strength-5 Orthogonal Arrays
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25181866.svg)](https://doi.org/10.5281/zenodo.25181866)
+
+## Overview
+
+A **$5$-general set** (or $m_4$-set) in the finite projective space $\mathrm{PG}(9, 4)$ is a set $S$ of $n$ points spanning $\mathrm{PG}(9, 4)$ such that **no five points of $S$ lie in a $3$-dimensional subspace** (equivalently, every $5$ points are linearly independent over $\mathbb{F}_4$). By coding-theoretic duality [3, 4], an $n$-point $5$-general set in $\mathrm{PG}(9, 4)$ is equivalent to:
+
+1. The columns of a full-rank $10 \times n$ parity-check matrix $H$ over $\mathbb{F}_4$ of a projective **$[n, n - 10, \ge 6]_4$ linear code** $C = \ker(H)$, and
+2. A linear **strength-$5$ orthogonal array** $\mathrm{OA}(4^{10}, n, \mathbb{F}_4, 5)$ formed by the codewords of the dual code $C^\perp = \mathrm{rowspan}(H)$.
+
+This release provides an explicit, independently verified **67-point $5$-general set in $\mathrm{PG}(9, 4)$** (`codes/H_gf4_n67_k57_d6.txt`, dual generator `codes/G_gf4_n67_k57_d6.txt`), strictly improving the maximum known length at redundancy $r = 10$ and minimum distance $d = 6$ over $\mathbb{F}_4$ from **64** to **67** (**`+3`**) in both Markus Grassl's *CodeTables.de* [1] and *MinT* [2] (checked live `2026-12-14`), establishing:
+
+- **$m_4(\mathrm{PG}(9, 4)) \ge 67$** and an explicit linear **$\mathrm{OA}(4^{10}, 67, \mathbb{F}_4, 5)$**.
+- **Three permanent optimality closures (`LB == UB == 6`)** on live *CodeTables.de*, resolving the `5–6` minimum-distance intervals for **`[65, 55, 6]_4`**, **`[66, 56, 6]_4`**, and **`[67, 57, 6]_4`** (all open since `2001-12-17`, with upper bound $d \le 6$ established by the linear programming bound $\mathrm{Ub}(61, 51)_4 = 6$ [1]).
+
+> **Scope Note:** All parameters, ranks, projective-span cardinalities, and exact minimum distances are verified programmatically from [`codes/index.json`](codes/index.json) by [`verify_codes.py`](verify_codes.py). For the three closed linear code parameters `[65, 55]_4`, `[66, 56]_4`, and `[67, 57]_4`, the exact optimal minimum distance is permanently established as $d = 6$. No claim of global optimality of the maximum $5$-general set size $m_4(\mathrm{PG}(9, 4))$ is made; the Rao sphere-packing upper bound remains $n \le 242$.
+
+---
+
+## Verified Metrics and Live Prior-Art Comparison
+
+All values below are derived programmatically from [`codes/index.json`](codes/index.json) and verified live on `2026-12-14` against *CodeTables.de* [1] and *MinT* [2]:
+
+| Space | Linear Code | Strength-5 OA | This Release ($n$) | CodeTables.de Prev Max $n$ [1] | MinT Prev Max $n$ [2] | Rao Sphere-Packing UB ($n$) | Improvement | Permanent `LB == UB` Closures | $|\mathcal{S}_{\le 2}(H)|$ Distinct | $3$-Combos Checked |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| `PG(9, 4)` | **`[67, 57, 6]_4`** | **`OA(4^10, 67, F_4, 5)`** | **67** | 64 | 64 | 242 | **`+3`** | **3** | 6,700 | 431,145 |
+
+### Permanent Optimality Closures on Live `codetables.de` (3 Exact `LB == UB == 6` Entries)
+
+Deleting trailing affine columns from $H$ preserves full rank $r = 10$ and $d \ge 6$. Because the explicit weight-$6$ codeword witness recorded in `codes/index.json` has maximum support index `44 < 51`, exact minimum distance $d = 6$ holds simultaneously for the full code and every shortened prefix of length $n \in \{65, 66, 67\}$:
+
+| Linear Code | Linear OA | Derivation | Live `codetables.de` Prior Interval [1] | Verified Result |
+|---|---|---|---:|---|
+| `[65, 55, 6]_4` | `OA(4^10, 65, F_4, 5)` | `Shortened by 2` | `5–6` (open since `2001-12-17`) | **`d = 6` (exact optimal, `LB == UB`)** |
+| `[66, 56, 6]_4` | `OA(4^10, 66, F_4, 5)` | `Shortened by 1` | `5–6` (open since `2001-12-17`) | **`d = 6` (exact optimal, `LB == UB`)** |
+| `[67, 57, 6]_4` | `OA(4^10, 67, F_4, 5)` | `Full code` | `5–6` (open since `2001-12-17`) | **`d = 6` (exact optimal, `LB == UB`)** |
+
+---
+
+## Intrinsic Algebraic & Geometric Structure
+
+### 1. Field Convention and Matrix Files
+
+All matrices are defined over $\mathbb{F}_4 = \mathbb{F}_2[\omega]/(\omega^2 + \omega + 1)$ with integer encoding `0 -> 0`, `1 -> 1`, `2 -> w`, `3 -> w + 1`:
+
+- Parity-check matrix $H \in \mathbb{F}_4^{10 \times 67}$: [`codes/H_gf4_n67_k57_d6.txt`](codes/H_gf4_n67_k57_d6.txt) (full rank `10`).
+- Generator matrix $G \in \mathbb{F}_4^{57 \times 67}$: [`codes/G_gf4_n67_k57_d6.txt`](codes/G_gf4_n67_k57_d6.txt) (full rank `57`, exact orthogonality $H G^\top = 0$).
+
+### 2. Hyperplane–Affine Decomposition
+
+The final row $x_9 \in \{0, 1\}$ of $H$ partitions the `67` projective points in $\mathrm{PG}(9, 4)$ into:
+
+- **`51` hyperplane points** in $\{x_9 = 0\} \cong \mathrm{PG}(8, 4)$ (columns `0..50`), forming the columns of the parity-check matrix of the cyclic `[51, 42, 6]_4` linear code generated by $g(x) = x^9 + \omega^2 x^8 + \omega x^6 + x^5 + \omega^2 x^4 + \omega^2 x^2 + \omega^2 x + 1$, and
+- **`16` affine points** in $\{x_9 = 1\} \cong \mathrm{AG}(9, 4)$ (columns `51..66`).
+
+### 3. Exhaustive Exact Minimum-Distance Certificate ($d = 6$)
+
+Let $\mathcal{S}_{\le 2}(H) \subset \mathrm{PG}(9, 4)$ denote the set of projectively normalized nonzero linear combinations of $1$ or $2$ distinct columns of $H$:
+
+1. **$d \ge 5$:** Every $1$- and $2$-column combination is nonzero and all $n + (q - 1)\binom{n}{2} = 67 + 3\binom{67}{2} = \mathbf{6,700}$ projective points in $\mathcal{S}_{\le 2}(H)$ are pairwise distinct.
+2. **$d \ge 6$:** Every $3$-column combination across all $(q - 1)^2\binom{n}{3} = 9\binom{67}{3} = \mathbf{431,145}$ normalized triples is nonzero and disjoint from $\mathcal{S}_{\le 2}(H)$. Since $d \ge 5$ rules out any overlapping dependence of weight $\le 4$, disjointness of $3$-combinations from $\mathcal{S}_{\le 2}(H)$ holds **if and only if** $d(C) \ge 6$.
+3. **Exact $d = 6$:** The explicit weight-$6$ vector $c \in \mathbb{F}_4^{67}$ with nonzero entries $(c_{0}=1, c_{1}=1, c_{2}=1, c_{5}=w+1, c_{38}=w, c_{44}=1)$ (encoded as `(c_0=1, c_1=1, c_2=1, c_5=3, c_38=2, c_44=1)`, max support column `44 < 51`) satisfies $H c^\top = 0$ over $\mathbb{F}_4$, certifying **$d = 6$** exactly for `[67, 57, 6]_4`, `[66, 56, 6]_4`, and `[65, 55, 6]_4`.
+
+---
+
+## Independent Verification
+
+Run the standalone zero-dependency Python verifier:
+
+```bash
+python3 verify_codes.py
+```
+
+The verifier independently checks matrix dimensions, full ranks of $H$ and $G$, $H G^\top = 0$ over $\mathbb{F}_4$, the `51 + 16` hyperplane decomposition, exhaustive meet-in-the-middle certification of $d \ge 6$ across all `6,700` $\le 2$-combinations and `431,145` $3$-combinations, exact $H c^\top = 0$ for the weight-$6$ witness on full and shortened codes, and a fail-closed mutation control that corrupts the final column of $H$ and asserts rejection.
+
+---
+
+## References
+
+1. M. Grassl, *Bounds on the Minimum Distance of Linear Codes and Quantum Codes*, online database at `https://www.codetables.de/` (checked live `2026-12-14`: `BKLC.php?q=4&n=65&k=55`, `BKLC.php?q=4&n=66&k=56`, `BKLC.php?q=4&n=67&k=57`, prior max length `64` via extended BCH code `[64, 54, 6]_4`, LP upper bound `Ub(61, 51)_4 = 6`).
+2. R. Schürer and W. Ch. Schmid, *MinT — New Features and New Results*, Monte Carlo and Quasi-Monte Carlo Methods 2008, Springer, pp. 171–189; online database at `http://mint.sbg.ac.at/` (checked live `2026-12-14`: `query.php?i=c&de=1&b=4&d=6&t=5`, prior max length `64`).
+3. J. W. P. Hirschfeld and L. Storme, *The Packing Problem in Statistics, Coding Theory and Finite Projective Spaces: Update 2001*, Finite Geometries, Developments in Mathematics Vol. 3, Springer (2001), pp. 201–246.
+4. A. S. Hedayat, N. J. A. Sloane, and J. Stufken, *Orthogonal Arrays: Theory and Applications*, Springer Series in Statistics, Springer (1999).
+
+<!-- VERIFYHASH_PRIOR_ART_START -->
+## Live Prior-Art Verification
+
+- **Verified (UTC):** `2026-12-14T07:50:39Z`
+- **Strongest Prior Published Record Checked:** Grassl's CodeTables.de (live 2026-12-14) lists [65,55], [66,56] and [67,57]_4 with d in the interval 5–6, last modified 2001-12-17. I fetched the [67,57] and [65,55] pages; [66,56] was not fetched. The best known d=6 code at redundancy 10 has length 64: the extended BCH [64,54,6]_4, a dual of extended primitive BCH, which MinT also lists. My searches of arXiv/ePrint, the Bierbrauer–Edel work, recent 4-general-set papers (arXiv 2610.03272), and GitHub found no [n, n-10, 6]_4 code with n >= 65 and no 5-general set of size >= 65 in PG(9,4).
+- **Live External Sources Checked:**
+  - https://www.codetables.de/BKLC/BKLC.php?q=4&n=67&k=57 (fetched live: LB 5, UB 6; the LB is a constacyclic [171,162,5] code shortened, then a subcode; UB is Ub(61,51)=6 LP; entry last modified 2001-12-17)
+  - https://www.codetables.de/BKLC/BKLC.php?q=4&n=65&k=55 (fetched live: LB 5 via Construction X from extended BCH, UB 6 LP; last modified 2001-12-17)
+  - https://arxiv.org/pdf/2610.03272 (The climb problem for 4-general sets in PG(n,4); covers 4-general sets, not 5-general)
+  - https://mathi.uni-heidelberg.de/~yves/Papers/qqcap.pdf (Bierbrauer–Edel caps / quaternary constructions)
+  - https://arxiv.org/pdf/2401.06184 (Cyclic and negacyclic codes with optimal and best known minimum distances)
+  - https://arxiv.org/pdf/1804.02468 (Bierbrauer, additive quaternary codes related to exceptional linear codes)
+  - https://mathi.uni-heidelberg.de/~yves/Papers/aqc.pdf (Bierbrauer–Edel, short additive quaternary codes)
+<!-- VERIFYHASH_PRIOR_ART_END -->

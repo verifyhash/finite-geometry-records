@@ -1,0 +1,14 @@
+{
+  "verified_at_utc": "2026-12-14T07:50:39Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Grassl's CodeTables.de (live 2026-12-14) lists [65,55], [66,56] and [67,57]_4 with d in the interval 5–6, last modified 2001-12-17. I fetched the [67,57] and [65,55] pages; [66,56] was not fetched. The best known d=6 code at redundancy 10 has length 64: the extended BCH [64,54,6]_4, a dual of extended primitive BCH, which MinT also lists. My searches of arXiv/ePrint, the Bierbrauer–Edel work, recent 4-general-set papers (arXiv 2610.03272), and GitHub found no [n, n-10, 6]_4 code with n >= 65 and no 5-general set of size >= 65 in PG(9,4).",
+  "sources_checked": [
+    "https://www.codetables.de/BKLC/BKLC.php?q=4&n=67&k=57 (fetched live: LB 5, UB 6; the LB is a constacyclic [171,162,5] code shortened, then a subcode; UB is Ub(61,51)=6 LP; entry last modified 2001-12-17)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=4&n=65&k=55 (fetched live: LB 5 via Construction X from extended BCH, UB 6 LP; last modified 2001-12-17)",
+    "https://arxiv.org/pdf/2610.03272 (The climb problem for 4-general sets in PG(n,4); covers 4-general sets, not 5-general)",
+    "https://mathi.uni-heidelberg.de/~yves/Papers/qqcap.pdf (Bierbrauer–Edel caps / quaternary constructions)",
+    "https://arxiv.org/pdf/2401.06184 (Cyclic and negacyclic codes with optimal and best known minimum distances)",
+    "https://arxiv.org/pdf/1804.02468 (Bierbrauer, additive quaternary codes related to exceptional linear codes)",
+    "https://mathi.uni-heidelberg.de/~yves/Papers/aqc.pdf (Bierbrauer–Edel, short additive quaternary codes)"
+  ]
+}

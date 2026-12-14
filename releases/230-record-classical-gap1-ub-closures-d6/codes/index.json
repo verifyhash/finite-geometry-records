@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "release_id": "230",
+  "slug": "record-classical-gap1-ub-closures-d6",
+  "codetables_snapshot_date": "2026-12-14",
+  "mint_snapshot_date": "2026-12-14",
+  "total_spaces": 1,
+  "total_permanent_ub_closures": 3,
+  "codes": [
+    {
+      "name": "gf4_n67_k57_d6",
+      "space": "PG(9, 4)",
+      "code_parameters": "[67, 57, 6]_4",
+      "oa_parameters": "OA(4^10, 67, F_4, 5)",
+      "q": 4,
+      "n": 67,
+      "k": 57,
+      "r": 10,
+      "d": 6,
+      "field_encoding": "GF(4) = F_2[w]/(w^2 + w + 1) with integer encoding 0->0, 1->1, 2->w, 3->w+1",
+      "h_file": "codes/H_gf4_n67_k57_d6.txt",
+      "g_file": "codes/G_gf4_n67_k57_d6.txt",
+      "hyperplane_points": 51,
+      "affine_points": 16,
+      "span_le2_projective_points": 6700,
+      "triples_checked": 431145,
+      "weight6_witness": [
+        {
+          "col": 0,
+          "coeff": 1
+        },
+        {
+          "col": 1,
+          "coeff": 1
+        },
+        {
+          "col": 2,
+          "coeff": 1
+        },
+        {
+          "col": 5,
+          "coeff": 3
+        },
+        {
+          "col": 38,
+          "coeff": 2
+        },
+        {
+          "col": 44,
+          "coeff": 1
+        }
+      ],
+      "weight6_max_col": 44,
+      "codetables_prev_max_n": 64,
+      "mint_prev_max_n": 64,
+      "codetables_ub_closure_count": 3,
+      "closed_optimal_codes": [
+        "[65, 55, 6]_4",
+        "[66, 56, 6]_4",
+        "[67, 57, 6]_4"
+      ],
+      "rao_sphere_packing_ub_n": 242,
+      "codetables_open_since": "2001-12-17",
+      "codetables_lb_source": "Extended BCH code [64, 54, 6]_4 (last modified 2002-03-12)",
+      "codetables_ub_source": "Linear programming bound Ub(61, 51)_4 = 6 via shortening",
+      "mint_source": "Extension C_e(4) of primitive BCH code (dual of [64, 54, 6]_4)"
+    }
+  ]
+}

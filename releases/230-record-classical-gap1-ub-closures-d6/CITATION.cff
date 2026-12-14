@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical artifacts, please cite this release."
+title: "Explicit 5-General Set of Size 67 in PG(9, 4): Three Permanent Optimality Closures for Quaternary Distance-6 Linear Codes"
+type: software
+authors:
+  - name: "VerifyHash"
+version: "1.6.0"
+date-released: "2026-12-14"
+license: MIT
+repository-code: "https://github.com/verifyhash/finite-geometry-records"
+doi: "10.5281/zenodo.25181866"
