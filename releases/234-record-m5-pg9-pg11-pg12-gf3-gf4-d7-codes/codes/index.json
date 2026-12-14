@@ -1,0 +1,222 @@
+{
+  "release_id": "234",
+  "verified_date": "2026-12-14",
+  "total_general_sets": 3,
+  "total_improved_codes": 5,
+  "codes": [
+    {
+      "id": "pg11_4_n49",
+      "space": "PG(11, 4)",
+      "q": 4,
+      "r": 12,
+      "n": 49,
+      "k": 37,
+      "d": 7,
+      "oa_strength": 6,
+      "oa_runs": 16777216,
+      "rank": 12,
+      "h_file": "codes/H_gf4_n49_k37_d7.txt",
+      "g_file": "codes/G_gf4_n49_k37_d7.txt",
+      "hyperplane_points": 42,
+      "affine_points": 7,
+      "S_le_3_distinct": 169393,
+      "S_le_3_expected": 169393,
+      "triples_checked": 165816,
+      "w7_witness": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          16,
+          2
+        ],
+        [
+          18,
+          3
+        ]
+      ],
+      "w7_max_col": 18,
+      "ct_prev_max_n": 46,
+      "mint_prev_max_n": 35,
+      "mint_query": "query.php?i=c&de=1&b=4&d=7&t=6",
+      "ct_improvement": 3,
+      "mint_improvement": 14,
+      "rao_sphere_packing_ub": 155,
+      "record_codes": [
+        {
+          "n": 47,
+          "k": 35,
+          "d": 7,
+          "derivation": "Shortened by 2",
+          "ct_prior": "6-9",
+          "ct_since": "2001-12-17"
+        },
+        {
+          "n": 48,
+          "k": 36,
+          "d": 7,
+          "derivation": "Shortened by 1",
+          "ct_prior": "6-8",
+          "ct_since": "2001-12-17"
+        },
+        {
+          "n": 49,
+          "k": 37,
+          "d": 7,
+          "derivation": "Full code",
+          "ct_prior": "6-8",
+          "ct_since": "2001-12-17"
+        }
+      ]
+    },
+    {
+      "id": "pg9_4_n27",
+      "space": "PG(9, 4)",
+      "q": 4,
+      "r": 10,
+      "n": 27,
+      "k": 17,
+      "d": 7,
+      "oa_strength": 6,
+      "oa_runs": 1048576,
+      "rank": 10,
+      "h_file": "codes/H_gf4_n27_k17_d7.txt",
+      "g_file": "codes/G_gf4_n27_k17_d7.txt",
+      "hyperplane_points": 21,
+      "affine_points": 6,
+      "S_le_3_distinct": 27405,
+      "S_le_3_expected": 27405,
+      "triples_checked": 26325,
+      "w7_witness": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "w7_max_col": 9,
+      "ct_prev_max_n": 26,
+      "mint_prev_max_n": 26,
+      "mint_query": "query.php?i=c&de=1&b=4&d=7&t=4",
+      "ct_improvement": 1,
+      "mint_improvement": 1,
+      "rao_sphere_packing_ub": 62,
+      "record_codes": [
+        {
+          "n": 27,
+          "k": 17,
+          "d": 7,
+          "derivation": "Full code",
+          "ct_prior": "6-8",
+          "ct_since": "2001-12-17"
+        }
+      ]
+    },
+    {
+      "id": "pg12_3_n43",
+      "space": "PG(12, 3)",
+      "q": 3,
+      "r": 13,
+      "n": 43,
+      "k": 30,
+      "d": 7,
+      "oa_strength": 6,
+      "oa_runs": 1594323,
+      "rank": 13,
+      "h_file": "codes/H_gf3_n43_k30_d7.txt",
+      "g_file": "codes/G_gf3_n43_k30_d7.txt",
+      "hyperplane_points": 34,
+      "affine_points": 9,
+      "S_le_3_distinct": 51213,
+      "S_le_3_expected": 51213,
+      "triples_checked": 49364,
+      "w7_witness": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          10,
+          2
+        ]
+      ],
+      "w7_max_col": 10,
+      "ct_prev_max_n": 42,
+      "mint_prev_max_n": 42,
+      "mint_query": "query.php?i=c&de=1&b=3&d=7&t=7",
+      "ct_improvement": 1,
+      "mint_improvement": 1,
+      "rao_sphere_packing_ub": 106,
+      "record_codes": [
+        {
+          "n": 43,
+          "k": 30,
+          "d": 7,
+          "derivation": "Full code",
+          "ct_prior": "6-8",
+          "ct_since": "2001-12-17"
+        }
+      ]
+    }
+  ]
+}

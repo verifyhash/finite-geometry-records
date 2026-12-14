@@ -1,0 +1,31 @@
+{
+  "title": "Explicit 6-General Sets in PG(11, 4), PG(9, 4), and PG(12, 3): Five Improved Distance-7 Classical Linear Codes and Linear Strength-6 Orthogonal Arrays",
+  "upload_type": "software",
+  "description": "Explicit 6-general sets of sizes 49 in PG(11,4), 27 in PG(9,4), and 43 in PG(12,3), yielding five improved distance-7 linear codes ([47,35,7]_4, [48,36,7]_4, [49,37,7]_4, [27,17,7]_4, [43,30,7]_3) and linear strength-6 orthogonal arrays beating live CodeTables.de and MinT.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.7.0",
+  "keywords": [
+    "linear codes",
+    "finite projective geometry",
+    "6-general sets",
+    "orthogonal arrays",
+    "GF(4)",
+    "GF(3)",
+    "CodeTables.de",
+    "MinT"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-m5-pg9-pg11-pg12-gf3-gf4-d7-codes/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

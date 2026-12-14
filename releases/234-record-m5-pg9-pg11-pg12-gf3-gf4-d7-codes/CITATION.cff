@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical artifacts, please cite this release."
+title: "Explicit 6-General Sets in PG(11, 4), PG(9, 4), and PG(12, 3): Five Improved Distance-7 Classical Linear Codes and Linear Strength-6 Orthogonal Arrays"
+type: software
+authors:
+  - name: "VerifyHash"
+version: "1.7.0"
+date-released: "2026-12-14"
+license: MIT
+repository-code: "https://github.com/verifyhash/finite-geometry-records"
+doi: "10.5281/zenodo.25183897"
