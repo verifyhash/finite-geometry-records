@@ -1,0 +1,32 @@
+{
+  "title": "Explicit 6-General Sets in PG(8, 7), PG(9, 7), PG(10, 7), and PG(10, 8): New Distance-7 Linear Codes and Strength-6 Orthogonal Arrays",
+  "upload_type": "software",
+  "description": "Four explicit 6-general sets (m_5-sets) in PG(8, 7) (n = 28), PG(9, 7) (n = 42), PG(10, 7) (n = 60), and PG(10, 8) (n = 81), yielding new distance-7 linear codes [28, 19, 7]_7, [42, 32, 7]_7, [60, 49, 7]_7, and [81, 70, 7]_8 and strength-6 orthogonal arrays that improve 13 live entries on codetables.de.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.4.0",
+  "keywords": [
+    "coding theory",
+    "linear codes",
+    "projective geometry",
+    "general sets",
+    "orthogonal arrays",
+    "codetables",
+    "distance-7 codes",
+    "GF(7)",
+    "GF(8)"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-m5-6general-sets-d7-codes/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

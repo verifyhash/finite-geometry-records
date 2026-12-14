@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.4.0` | `2026-12-14T03:12:18Z` | **Explicit 6-General Sets in PG(8, 7), PG(9, 7), PG(10, 7), and PG(10, 8): New Distance-7 Linear Codes and Strength-6 Orthogonal Arrays** | [`10.5281/zenodo.25174657`](https://doi.org/10.5281/zenodo.25174657) | [`releases/209-record-m5-6general-sets-d7-codes/`](releases/209-record-m5-6general-sets-d7-codes/) |
 | `v1.3.0` | `2026-12-13T22:28:41Z` | **Explicit 5-General Sets in PG(7, 7), PG(7, 8), and PG(7, 9): New Distance-6 Linear Codes and Strength-5 Orthogonal Arrays** | [`10.5281/zenodo.25168102`](https://doi.org/10.5281/zenodo.25168102) | [`releases/189-record-m4-pg7-5general-sets-d6-codes/`](releases/189-record-m4-pg7-5general-sets-d6-codes/) |
 | `v1.2.0` | `2026-12-13T15:05:28Z` | **New Binary Linear Covering Codes of Radius 4 and 3-Saturating Sets in PG(r - 1, 2)** | [`10.5281/zenodo.25157958`](https://doi.org/10.5281/zenodo.25157958) | [`releases/174-record-binary-covering-codes-radius4/`](releases/174-record-binary-covering-codes-radius4/) |
 | `v1.1.0` | `2026-12-13T13:40:44Z` | **New Binary Linear Covering Codes of Radius 3 and 2-Saturating Sets in PG(r-1, 2)** | [`10.5281/zenodo.25155986`](https://doi.org/10.5281/zenodo.25155986) | [`releases/171-record-binary-covering-codes-radius3/`](releases/171-record-binary-covering-codes-radius3/) |
