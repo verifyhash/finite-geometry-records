@@ -1,0 +1,18 @@
+{
+  "title": "No three in line on the side-22 triangular grid: a(22) = 29",
+  "upload_type": "dataset",
+  "description": "A proof that a(22) = 29 for OEIS A234349 (data currently ends at a(21) = 28): an explicit set of 29 points on the side-22 triangular grid with no three collinear, and a zero-dependency verifier that checks it and enumerates all cases to show that 30 points are impossible.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.10.0",
+  "license": "MIT",
+  "keywords": [
+    "no-three-in-line",
+    "triangular grid",
+    "OEIS A234349",
+    "discrete geometry"
+  ]
+}

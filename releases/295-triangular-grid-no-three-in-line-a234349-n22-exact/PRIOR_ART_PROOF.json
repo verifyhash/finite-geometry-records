@@ -1,0 +1,21 @@
+{
+  "verified_at_utc": "2026-12-15T04:12:23Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A234349 (https://oeis.org/A234349) lists exact values only up to a(21)=28 (Rob Pratt, 2015). For n=22 the strongest published result found is VerifyHash's own lower bound a(22) >= 29 (https://zenodo.org/records/25221166, DOI 10.5281/zenodo.25221166), which the README discloses. No published upper bound a(22) <= 29 or exact value of a(22) was found.",
+  "sources_checked": [
+    "https://oeis.org/A234349 (live text and revision history to #22, 2026-12-06: data ends at a(21)=28; a(17)-a(21) by Rob Pratt, 2015)",
+    "https://oeis.org/A194136 (table and b-file: index 127, i.e. T(7,10), is 6; index 143, i.e. T(7,11), is 0)",
+    "https://oeis.org/A234350 (non-equivalent arrangements; metadata only)",
+    "https://arxiv.org/abs/2501.19385 (General Position Problem survey; text searched, its triangular-grid mention only points to A194136)",
+    "https://zenodo.org/records/25221166 (VerifyHash, earlier 29-point set, a(22) >= 29)",
+    "https://zenodo.org/records/25221280 (VerifyHash, lower bounds for n = 23, 25, 26, 27)",
+    "https://github.com/verifyhash/finite-geometry-records (v1.8.0 file tree contains the earlier release cited in the README)",
+    "https://arxiv.org/abs/2612.12629 (abstract only: square grid, asymptotic lower bound)",
+    "https://arxiv.org/abs/2605.09215 (search result only: checkerboard grid)",
+    "https://arxiv.org/abs/2609.25133 (search result only: cube and square grid)",
+    "https://arxiv.org/abs/2602.07751 (search result only: square grid)",
+    "https://github.com/vjdad4m/no3inline (search result only: square grid)",
+    "eprint.iacr.org via WebSearch site query: no relevant result returned",
+    "GitHub repository search API for 'no-three-in-line triangular': 0 repositories"
+  ]
+}

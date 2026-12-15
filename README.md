@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.10.0` | `2026-12-15T04:12:23Z` | **No three in line on the side-22 triangular grid: a(22) = 29** | [`10.5281/zenodo.25221397`](https://doi.org/10.5281/zenodo.25221397) | [`releases/295-triangular-grid-no-three-in-line-a234349-n22-exact/`](releases/295-triangular-grid-no-three-in-line-a234349-n22-exact/) |
 | `v1.9.0` | `2026-12-15T04:05:46Z` | **No three in line on the side-23, 25, 26 and 27 triangular grids: new lower bounds for OEIS A234349** | [`10.5281/zenodo.25221280`](https://doi.org/10.5281/zenodo.25221280) | [`releases/294-triangular-grid-no-three-in-line-a234349-n23-n27/`](releases/294-triangular-grid-no-three-in-line-a234349-n23-n27/) |
 | `v1.8.0` | `2026-12-15T04:01:11Z` | **No three in line on the side-22 triangular grid: 29 points** | [`10.5281/zenodo.25221166`](https://doi.org/10.5281/zenodo.25221166) | [`releases/289-triangular-grid-no-three-in-line-max-points-a234349/`](releases/289-triangular-grid-no-three-in-line-max-points-a234349/) |
 | `v1.7.0` | `2026-12-14T08:51:57Z` | **Explicit 6-General Sets in PG(11, 4), PG(9, 4), and PG(12, 3): Five Improved Distance-7 Classical Linear Codes and Linear Strength-6 Orthogonal Arrays** | [`10.5281/zenodo.25183897`](https://doi.org/10.5281/zenodo.25183897) | [`releases/234-record-m5-pg9-pg11-pg12-gf3-gf4-d7-codes/`](releases/234-record-m5-pg9-pg11-pg12-gf3-gf4-d7-codes/) |
