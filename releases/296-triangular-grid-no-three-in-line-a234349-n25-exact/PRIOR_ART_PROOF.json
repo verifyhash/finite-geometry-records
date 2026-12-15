@@ -1,0 +1,18 @@
+{
+  "verified_at_utc": "2026-12-15T06:28:52Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A234349 (https://oeis.org/A234349) lists exact values only for n=1..21, with a(17)-a(21) by Rob Pratt, 2015. For n=25 the only prior result found is VerifyHash's own lower bound a(25)>=33 (https://doi.org/10.5281/zenodo.25221280, 2026-12-15), which the README discloses. No published exact value or upper bound of 33 for n=25 was found.",
+  "sources_checked": [
+    "https://oeis.org/A234349 (data a(1)..a(21), ends at 28; no value or bound for n>=22; keyword 'more')",
+    "https://oeis.org/A194136 (counts of k-point arrangements; no n=25 value)",
+    "https://oeis.org/A007401 (no n=25 triangular-grid statement)",
+    "https://zenodo.org/api/records?q=A234349 (4 records, all by VerifyHash: a(22)>=29, a(22)=29, a(23)/a(25)/a(26)/a(27) lower bounds, a(24)=32)",
+    "https://arxiv.org/pdf/2606.26399 (Geometry-Aware MCTS; text search for triangular grid/lattice, hexagonal, A234349 gave no hits)",
+    "https://arxiv.org/pdf/2311.13183 (No-Three-in-a-Theta; same text search gave no hits)",
+    "https://arxiv.org/abs/2609.25133 (cube and plane no-three-in-line; abstract only)",
+    "https://arxiv.org/html/2606.02843v1 (extensible no-(k(n)+1)-in-line, square grid; partly read)",
+    "https://arxiv.org/html/2602.07751v1 (CSP for square-grid no-three-in-line; search result only)",
+    "https://en.wikipedia.org/wiki/No-three-in-line_problem (search result only)",
+    "site:eprint.iacr.org web search (no ePrint results returned)"
+  ]
+}

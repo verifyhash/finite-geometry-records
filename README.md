@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.12.0` | `2026-12-15T06:28:52Z` | **No three in line on the side-25 triangular grid: a(25) = 33** | [`10.5281/zenodo.25225562`](https://doi.org/10.5281/zenodo.25225562) | [`releases/296-triangular-grid-no-three-in-line-a234349-n25-exact/`](releases/296-triangular-grid-no-three-in-line-a234349-n25-exact/) |
 | `v1.11.0` | `2026-12-15T04:37:10Z` | **No three in line on the side-24 triangular grid: a(24) = 32** | [`10.5281/zenodo.25221967`](https://doi.org/10.5281/zenodo.25221967) | [`releases/291-triangular-grid-no-three-in-line-a234349-n24/`](releases/291-triangular-grid-no-three-in-line-a234349-n24/) |
 | `v1.10.0` | `2026-12-15T04:12:23Z` | **No three in line on the side-22 triangular grid: a(22) = 29** | [`10.5281/zenodo.25221397`](https://doi.org/10.5281/zenodo.25221397) | [`releases/295-triangular-grid-no-three-in-line-a234349-n22-exact/`](releases/295-triangular-grid-no-three-in-line-a234349-n22-exact/) |
 | `v1.9.0` | `2026-12-15T04:05:46Z` | **No three in line on the side-23, 25, 26 and 27 triangular grids: new lower bounds for OEIS A234349** | [`10.5281/zenodo.25221280`](https://doi.org/10.5281/zenodo.25221280) | [`releases/294-triangular-grid-no-three-in-line-a234349-n23-n27/`](releases/294-triangular-grid-no-three-in-line-a234349-n23-n27/) |
