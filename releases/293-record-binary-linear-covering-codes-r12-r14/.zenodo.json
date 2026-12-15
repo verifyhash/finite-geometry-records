@@ -1,0 +1,30 @@
+{
+  "title": "New Upper Bounds on Binary Linear Radius-2 Covering Codes for Codimensions r=12 and r=14: l_2(12,2) <= 104 and l_2(14,2) <= 212",
+  "upload_type": "software",
+  "description": "Explicit exhaustively verified binary linear radius-2 covering codes [104, 92, 3]_2 2 and [212, 198, 3]_2 2 (equivalently minimal 1-saturating sets in PG(11, 2) and PG(13, 2)) establishing l_2(12, 2) <= 104 and l_2(14, 2) <= 212, each improving the published 1994/2026 upper bounds (107 and 215) by 3 columns.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.13.0",
+  "keywords": [
+    "covering codes",
+    "binary linear codes",
+    "length function",
+    "saturating sets",
+    "projective spaces",
+    "finite geometry",
+    "coding theory"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-binary-linear-covering-codes-r12-r14/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
