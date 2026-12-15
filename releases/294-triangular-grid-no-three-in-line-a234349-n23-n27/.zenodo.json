@@ -1,0 +1,18 @@
+{
+  "title": "No three in line on the side-23, 25, 26 and 27 triangular grids: new lower bounds for OEIS A234349",
+  "upload_type": "dataset",
+  "description": "Explicit point sets with no three collinear on the side-n triangular grid: 30 points for n = 23, 33 points for n = 25 34 points for n = 26 and 35 points for n = 27, giving a(23) >= 30, a(25) >= 33, a(26) >= 34, a(27) >= 35 for OEIS A234349 (data currently ends at a(21) = 28). Includes an exact zero-dependency verifier.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.9.0",
+  "license": "MIT",
+  "keywords": [
+    "no-three-in-line",
+    "triangular grid",
+    "OEIS A234349",
+    "discrete geometry"
+  ]
+}

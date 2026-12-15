@@ -1,0 +1,20 @@
+{
+  "verified_at_utc": "2026-12-15T04:05:46Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A234349 (Heinrich Ludwig, 2013; a(17)-a(21) from Rob Pratt, 27 Jul 2015), https://oeis.org/A234349: exact values for n=1..21, ending at a(21)=28. No published value or lower bound was found for n=23, 25, 26 or 27. By grid inclusion, the best bound implied by the published data there is 28.",
+  "sources_checked": [
+    "https://oeis.org/A234349 (data n=1..21 only, a(21)=28; no bounds for n>=22)",
+    "https://oeis.org/history?seq=A234349 (no draft terms or bounds for n>=22)",
+    "https://oeis.org/A234350 (configuration counts up to symmetry; main page read, b-file has 152 entries, no stated maxima for n>=22)",
+    "https://oeis.org/A194136 (counts of k-point placements; page states no maxima, b-file not read)",
+    "https://oeis.org/A007402 (No-3-in-line for equilateral triangle array, n=1..12 only; page does not define the quantity)",
+    "https://oeis.org/A007401 (agrees with A234349 to n=13; no no-three-in-line bound)",
+    "https://github.com/EigenOrbitLLC/research (A234351-A234354 counts for fixed k, not maxima)",
+    "https://arxiv.org/pdf/2606.26399 (Geometry-Aware MCTS; text search found no triangular grid content)",
+    "https://arxiv.org/abs/2605.09215 (checkerboard square grid, not triangular)",
+    "https://arxiv.org/abs/2602.07751 (square grid, search result only)",
+    "https://arxiv.org/abs/2512.11469 (square grid, search result only)",
+    "https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html (square grid, search result only)",
+    "https://github.com/henryl-nance/no-three-in-line-3d (3D cubic grid, search result only)"
+  ]
+}

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "No three in line on the side-23, 25, 26 and 27 triangular grids: new lower bounds for OEIS A234349"
+type: dataset
+authors:
+  - name: "VerifyHash"
+    website: "https://verifyhash.com"
+    email: "hello@verifyhash.com"
+version: "1.9.0"
+doi: "10.5281/zenodo.25221280"
+repository-code: "https://github.com/verifyhash/finite-geometry-records"
+license: MIT
+date-released: "2026-12-15"
