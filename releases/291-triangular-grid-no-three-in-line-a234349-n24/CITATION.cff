@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "No three in line on the side-24 triangular grid: a(24) = 32"
+type: dataset
+authors:
+  - name: "VerifyHash"
+    website: "https://verifyhash.com"
+    email: "hello@verifyhash.com"
+version: "1.11.0"
+doi: "10.5281/zenodo.25221967"
+repository-code: "https://github.com/verifyhash/finite-geometry-records"
+license: MIT
+date-released: "2026-12-15"

@@ -1,0 +1,18 @@
+{
+  "title": "No three in line on the side-24 triangular grid: a(24) = 32",
+  "upload_type": "dataset",
+  "description": "An explicit set of 32 points on the side-24 triangular grid with no three collinear, matching the coordinate-sum upper bound, so a(24) = 32 for OEIS A234349 (data currently ends at a(21) = 28). Includes an exact zero-dependency verifier.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.11.0",
+  "license": "MIT",
+  "keywords": [
+    "no-three-in-line",
+    "triangular grid",
+    "OEIS A234349",
+    "discrete geometry"
+  ]
+}

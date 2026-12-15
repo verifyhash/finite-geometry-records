@@ -1,0 +1,19 @@
+{
+  "verified_at_utc": "2026-12-15T04:37:10Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A234349 (Heinrich Ludwig, 2013; a(17)-a(21) by Rob Pratt, Jul 27 2015), https://oeis.org/A234349: exact values for n=1..21, ending a(21)=28. No published value, bound or configuration for n=24 was found.",
+  "sources_checked": [
+    "https://oeis.org/A234349 (entry: 21 terms ending 27, 28; fetched via a web-fetch subagent)",
+    "https://oeis.org/A234349/b234349.txt (n=1..21 only)",
+    "https://oeis.org/history?seq=A234349 (December 2026 edits are wording only; last data edit 2015)",
+    "https://oeis.org/draft/A234349 (no pending changes)",
+    "https://oeis.org/A194136 (placement counts, nothing for n>=22)",
+    "https://oeis.org/A234350 (counts by orbit, nothing for n>=16)",
+    "https://github.com/EigenOrbitLLC/research (counts of k-point placements on triangular grids, A234351-A234354; not maxima)",
+    "https://github.com/iwasborninbali (profile and one repo read; cube and square grid work; other repos not opened)",
+    "https://arxiv.org/abs/2609.25133 (abstract only: cube and square grid)",
+    "https://arxiv.org/abs/2605.09215 (abstract only: checkerboard subset of the square grid)",
+    "https://arxiv.org/pdf/2501.19385 (General Position Problem survey; search excerpt only, points to A194136)",
+    "https://arxiv.org/pdf/2209.01447 (extensible no-three-in-line; search excerpt only)"
+  ]
+}
