@@ -1,0 +1,21 @@
+{
+  "verified_at_utc": "2026-12-15T04:01:11Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A234349 (https://oeis.org/A234349): a(21)=28, from the a(17)-a(21) extension by Rob Pratt, 27 Jul 2015. No a(22) value or bound is listed, so the best implied prior bound is a(22) >= 28 by monotonicity. No published 29-point set for side 22 was found.",
+  "sources_checked": [
+    "https://oeis.org/A234349 (live entry, revision #22: data end at a(21)=28)",
+    "https://oeis.org/history?seq=A234349 (latest 10 revisions: last data extension is Rob Pratt, 27 Jul 2015; the Dec 2026 edit changed only the wording of the name)",
+    "https://oeis.org/A234349/b234349.txt (b-file ends at 21 28)",
+    "https://oeis.org/A194136 and https://oeis.org/A194136/b194136.txt (R. H. Hardin count table, 267 terms; largest index does not reach row 22 at k=29)",
+    "https://oeis.org/A234350 (non-equivalent arrangement counts, 152 terms)",
+    "https://oeis.org/A000769 (square grid; cross-references A194136 for the triangular grid)",
+    "https://arxiv.org/abs/2501.19385 (General Position Problem survey; search excerpt only, points to A194136 for the triangular grid)",
+    "https://arxiv.org/abs/2602.07751 (Prellberg, square grid; search excerpt only)",
+    "https://arxiv.org/abs/2209.01447 (extensible no-three-in-line; search excerpt only)",
+    "https://arxiv.org/pdf/2605.09215 (checkerboard grid; title and search listing only)",
+    "https://arxiv.org/pdf/2512.11469 (classical and AI approaches, square grid; search excerpt only)",
+    "https://github.com/vjdad4m/no3inline (square grid; search excerpt only)",
+    "GitHub repository search API for A234349 and for no-three-in-line triangular: 0 results",
+    "eprint.iacr.org via a site: WebSearch query: no ePrint results were returned"
+  ]
+}
