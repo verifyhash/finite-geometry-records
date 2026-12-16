@@ -1,0 +1,18 @@
+{
+  "verified_at_utc": "2026-12-16T12:10:17Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "t_2(2,113) <= 33 and t_2(2,131) <= 36 in D. Bartoli, A. A. Davydov, G. Faina, A. A. Kreshchuk, S. Marcugini, F. Pambianco, 'Tables, bounds and graphics of the smallest known sizes of complete arcs in the plane PG(2,q) for all q <= 160001 and sporadic q in the interval [160801...430007]', arXiv:1312.2155v3 (2015), Table 4 (https://arxiv.org/src/1312.2155/anc/dataTable4.csv); companion FOP lexiarc table gives 40 and 41 (https://arxiv.org/src/1404.0469v3/anc/dataTable3.csv) and random complete arc table gives 38 and 41 (https://arxiv.org/src/1405.5862v1/anc/dataTable1.csv).",
+  "sources_checked": [
+    "https://arxiv.org/abs/1312.2155",
+    "https://arxiv.org/src/1312.2155/anc/dataTable4.csv",
+    "https://arxiv.org/src/1312.2155v3/anc/dataTable1.csv",
+    "https://arxiv.org/abs/1404.0469",
+    "https://arxiv.org/src/1404.0469v3/anc/dataTable3.csv",
+    "https://arxiv.org/abs/1405.5862",
+    "https://arxiv.org/src/1405.5862v1/anc/dataTable1.csv",
+    "https://zenodo.org/api/records?q=%22complete+arc%22+%22PG(2%22&size=20",
+    "https://github.com/verifyhash/complete-arc-pg2-103-size-30",
+    "https://github.com/verifyhash/complete-arc-pg2-107-size-31",
+    "https://github.com/verifyhash/complete-arcs-pg2-113-size-30-pg2-131-size-34"
+  ]
+}

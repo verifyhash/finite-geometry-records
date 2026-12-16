@@ -1,0 +1,37 @@
+# Complete arc of size 34 in PG(2,131), field F_131
+# one point per line: homogeneous coordinates x y z over F_131 (0 <= coord < 131)
+# no three points collinear; every point of PG(2,131) lies on a secant
+0 0 1
+4 22 1
+6 106 1
+15 101 1
+20 3 1
+22 60 1
+30 3 1
+31 58 1
+36 123 1
+38 20 1
+42 110 1
+44 38 1
+45 25 1
+47 78 1
+49 63 1
+54 10 1
+68 105 1
+71 66 1
+71 124 1
+74 78 1
+75 71 1
+81 111 1
+84 113 1
+88 12 1
+89 125 1
+92 99 1
+93 38 1
+94 64 1
+99 37 1
+99 102 1
+100 57 1
+102 62 1
+114 88 1
+119 55 1

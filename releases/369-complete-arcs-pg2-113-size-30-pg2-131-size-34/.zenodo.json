@@ -1,0 +1,19 @@
+{
+  "title": "Complete arcs of size 30 in PG(2,113) and size 34 in PG(2,131)",
+  "description": "Verified point sets giving t_2(2,113) <= 30 and t_2(2,131) <= 34, improving the smallest known complete arc sizes 33 and 36 in the reference tables for PG(2,q). Includes a zero-dependency exact verifier.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.15.0",
+  "license": "mit",
+  "upload_type": "dataset",
+  "keywords": [
+    "projective plane",
+    "complete arc",
+    "saturating set",
+    "PG(2,q)",
+    "finite geometry"
+  ]
+}

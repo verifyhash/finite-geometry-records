@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Complete arcs of size 30 in PG(2,113) and size 34 in PG(2,131)"
+authors:
+  - name: "VerifyHash"
+version: "1.15.0"
+date-released: "2026-12-16"
+license: MIT
+repository-code: "https://github.com/verifyhash/finite-geometry-records"
+url: "https://verifyhash.com"
+doi: "10.5281/zenodo.25289463"
+keywords:
+  - projective plane
+  - complete arc
+  - saturating set
+  - PG(2,q)
+  - finite geometry

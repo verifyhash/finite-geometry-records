@@ -1,0 +1,33 @@
+# Complete arc of size 30 in PG(2,113), field F_113
+# one point per line: homogeneous coordinates x y z over F_113 (0 <= coord < 113)
+# no three points collinear; every point of PG(2,113) lies on a secant
+9 46 1
+10 63 1
+11 89 1
+26 42 1
+31 17 1
+36 68 1
+38 82 1
+39 77 1
+40 44 1
+43 104 1
+44 107 1
+47 11 1
+50 58 1
+54 87 1
+59 26 1
+63 55 1
+66 102 1
+69 6 1
+70 9 1
+73 69 1
+74 36 1
+75 31 1
+77 45 1
+82 96 1
+87 71 1
+102 24 1
+103 50 1
+104 67 1
+1 0 0
+0 1 0
