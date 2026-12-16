@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.23.0` | `2026-12-16T17:15:39Z` | **Small (1,3)- and (1,4)-saturating sets in PG(2,q) for prime q = 13..113** | [`10.5281/zenodo.25300986`](https://doi.org/10.5281/zenodo.25300986) | [`releases/380-mu-saturating-sets-pg2q-mu3-mu4-prime-q-13-113/`](releases/380-mu-saturating-sets-pg2q-mu3-mu4-prime-q-13-113/) |
 | `v1.22.0` | `2026-12-16T17:00:23Z` | **Small (1,2)-saturating sets in PG(2,q) for q = 23, 81, 121, 125, 169** | [`10.5281/zenodo.25300417`](https://doi.org/10.5281/zenodo.25300417) | [`releases/379-saturating-sets-pg2q-mu2-q23-81-121-125-169/`](releases/379-saturating-sets-pg2q-mu2-q23-81-121-125-169/) |
 | `v1.21.0` | `2026-12-16T16:44:17Z` | **Small (1,mu)-saturating sets in PG(2,q) for mu = 3, 4 and square q = 16, 25, 49, 81, 121, 169** | [`10.5281/zenodo.25299975`](https://doi.org/10.5281/zenodo.25299975) | [`releases/378-mu-saturating-sets-pg2q-mu-3-4-square-q-16-169/`](releases/378-mu-saturating-sets-pg2q-mu-3-4-square-q-16-169/) |
 | `v1.20.0` | `2026-12-16T16:20:58Z` | **Small (1,2)-saturating sets in PG(2,q) for q = 19, 25, 27, 29, 32, 37, 41, 43, 47, 49** | [`10.5281/zenodo.25299369`](https://doi.org/10.5281/zenodo.25299369) | [`releases/377-small-1-2-saturating-sets-pg2q-q19-49/`](releases/377-small-1-2-saturating-sets-pg2q-q19-49/) |

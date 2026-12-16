@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Small (1,3)- and (1,4)-saturating sets in PG(2,q) for prime q = 13..113"
+authors:
+  - name: "VerifyHash"
+version: "1.23.0"
+doi: "10.5281/zenodo.25300986"
+date-released: "2026-12-16"
+license: MIT
+repository-code: "https://github.com/verifyhash/finite-geometry-records"
+url: "https://verifyhash.com"

@@ -1,0 +1,21 @@
+{
+  "title": "Small (1,3)- and (1,4)-saturating sets in PG(2,q) for prime q = 13..113",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.23.0",
+  "license": "mit",
+  "description": "Verified minimal (1,3)- and (1,4)-saturating point sets in the Desarguesian projective plane PG(2,q) for every prime q with 13 <= q <= 113, given as explicit homogeneous coordinate lists over GF(q), together with a zero-dependency exact verifier.",
+  "keywords": [
+    "projective plane",
+    "PG(2,q)",
+    "saturating set",
+    "multiple covering of the farthest-off points",
+    "MCF code",
+    "covering code",
+    "finite geometry"
+  ]
+}
