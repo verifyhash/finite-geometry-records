@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use these configurations, please cite this dataset."
+title: "Small (1,mu)-saturating sets in PG(2,q) for mu = 5..10 and 127 <= q <= 233"
+authors:
+  - name: "VerifyHash"
+version: "1.26.0"
+doi: "10.5281/zenodo.25307505"
+repository-code: "https://github.com/verifyhash/finite-geometry-records"
+license: MIT
+date-released: "2026-12-16"
