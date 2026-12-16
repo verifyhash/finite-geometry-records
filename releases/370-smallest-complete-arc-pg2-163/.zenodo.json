@@ -1,0 +1,19 @@
+{
+  "title": "A complete 38-arc in the projective plane PG(2,163)",
+  "description": "An explicit complete arc of size 38 in the Desarguesian projective plane PG(2,163): 38 points, no three collinear, whose bisecants cover every one of the 26733 points of the plane. This improves the smallest known size of a complete arc in PG(2,163) from 41 to 38. Includes a zero-dependency exact verification script.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "upload_type": "dataset",
+  "version": "1.16.0",
+  "keywords": [
+    "projective plane",
+    "complete arc",
+    "PG(2,q)",
+    "finite geometry",
+    "saturating set"
+  ]
+}

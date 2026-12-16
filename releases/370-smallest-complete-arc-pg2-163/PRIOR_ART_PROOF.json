@@ -1,0 +1,14 @@
+{
+  "verified_at_utc": "2026-12-16T12:34:19Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "t_2(2,163) <= 41 in Table 4 (ancillary dataTable4.csv) of Bartoli, Davydov, Faina, Kreshchuk, Marcugini, and Pambianco, 'Tables, bounds and graphics of the smallest known sizes of complete arcs in the plane PG(2,q) for all q <= 160001 and sporadic q in the interval [160801...430007]', arXiv:1312.2155v3 (2015), https://arxiv.org/abs/1312.2155v3 and https://arxiv.org/src/1312.2155v3/anc/dataTable4.csv (entry: '163, 41').",
+  "sources_checked": [
+    "https://arxiv.org/abs/1312.2155v3",
+    "https://arxiv.org/src/1312.2155v3/anc/dataTable4.csv",
+    "https://arxiv.org/abs/1404.0469v3",
+    "https://arxiv.org/src/1404.0469v3/anc/dataTable3.csv",
+    "https://arxiv.org/abs/2611.20167v1",
+    "https://arxiv.org/abs/2007.00911",
+    "https://api.github.com/repos/verifyhash/smallest-complete-arc-pg2-163"
+  ]
+}
