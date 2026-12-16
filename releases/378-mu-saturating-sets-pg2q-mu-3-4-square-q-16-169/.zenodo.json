@@ -1,0 +1,19 @@
+{
+  "title": "Small (1,mu)-saturating sets in PG(2,q) for mu = 3, 4 and square q = 16, 25, 49, 81, 121, 169",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.21.0",
+  "license": "MIT",
+  "upload_type": "dataset",
+  "keywords": [
+    "finite geometry",
+    "projective plane",
+    "saturating sets",
+    "multiple coverings of the farthest-off points",
+    "MCF codes",
+    "covering codes"
+  ]
+}

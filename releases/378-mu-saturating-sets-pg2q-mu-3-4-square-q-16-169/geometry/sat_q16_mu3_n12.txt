@@ -1,0 +1,16 @@
+# (1,3)-saturating set in PG(2,16), size n=12
+# every point of PG(2,16) outside this set lies on at least 3 distinct secant lines of the set
+# one projective point per line: homogeneous coordinates x y z over GF(16)
+# field elements encoded as integers 0..15 (base-p digit packing of the polynomial representation)
+1 0 1
+1 0 11
+1 2 14
+1 4 2
+1 4 13
+1 6 9
+1 7 1
+1 7 9
+1 12 0
+1 12 12
+1 15 0
+1 15 12

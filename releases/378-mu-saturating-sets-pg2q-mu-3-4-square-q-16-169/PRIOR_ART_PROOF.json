@@ -1,0 +1,15 @@
+{
+  "verified_at_utc": "2026-12-16T16:44:17Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Bartoli, Davydov, Giulietti, Marcugini, Pambianco, 'Further results on multiple coverings of the farthest-off points' (AMC 10(3):613-632, 2016; https://ar5iv.arxiv.org/html/1506.00392) tabulates mu>=3 sets only for q<=9 (Tables 4-5) and gives Proposition 6.2(iii) Baer bound l_mu(2,3,q) <= mu(3*sqrt(q)-1) (33,44; 42,56; 60,80; 78,104; 96,128; 114,152), Remark 3.4 / Tables 2-3 disjoint-union bounds (q=16: 20,22; q=25: 29,34; q=49: 47,58; q=81: 70,90), Proposition 5.4 Baer subplane q+sqrt(q)+1 (21,31,57,91,133,183, multiplicity-only), and classical hyperoval/conic sizes (q=16: 18; q=25: 26; q=49: 50; q=81: 82; q=121: 122; q=169: 170). Bartoli et al., 'On upper bounds on the smallest size of a saturating set in a projective plane' (https://ar5iv.arxiv.org/html/1505.01426, Theorem 4.1) gives the non-constructive probabilistic bound s_4(2,169) <= floor(2.8*sqrt(170*ln(170))+2) = 84. All 12 dataset sets (12,13; 17,19; 26,29; 36,40; 47,51; 57,62) strictly beat every one of these prior bounds.",
+  "sources_checked": [
+    "https://ar5iv.arxiv.org/html/1506.00392",
+    "https://doi.org/10.3934/amc.2016030",
+    "https://ar5iv.arxiv.org/html/1505.01426",
+    "https://doi.org/10.3934/amc.2015.9.63",
+    "https://ar5iv.arxiv.org/html/1701.01379",
+    "https://ar5iv.arxiv.org/html/1702.07939",
+    "https://ar5iv.arxiv.org/html/2101.12722",
+    "https://ar5iv.arxiv.org/html/2310.02715"
+  ]
+}
