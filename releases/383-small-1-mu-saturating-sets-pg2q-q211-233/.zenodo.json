@@ -1,0 +1,21 @@
+{
+  "title": "Small (1,mu)-saturating sets in PG(2,q) for q = 211, 223, 227, 229, 233 and mu = 2 to 6",
+  "upload_type": "dataset",
+  "version": "1.25.0",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "description": "Explicit (1,mu)-saturating point sets in the Desarguesian projective plane PG(2,q) for q = 211, 223, 227, 229, 233 and mu = 2,...,6, with an exact zero-dependency verification script. Each set is removal-critical. The sizes improve on all published upper bounds for these parameters.",
+  "license": "mit",
+  "keywords": [
+    "projective plane",
+    "saturating set",
+    "covering code",
+    "multiple covering of the farthest-off points",
+    "MCF code",
+    "PG(2,q)",
+    "finite geometry"
+  ]
+}

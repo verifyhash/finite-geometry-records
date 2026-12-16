@@ -1,0 +1,13 @@
+{
+  "verified_at_utc": "2026-12-16T21:32:22Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Bartoli, Davydov, Giulietti, Marcugini, Pambianco, 'On upper bounds on the smallest size of a saturating set in a projective plane' (arXiv:1505.01426v3, https://arxiv.org/html/1505.01426v3) Theorem 4.1 eqs. (4.6)-(4.8) proves s_2(2,q) <= floor(2.4*sqrt((q+1)*ln(q+1))+2) = {82, 85, 86, 86, 87}, s_3(2,q) <= floor(2.6*sqrt((q+1)*ln(q+1))+2) = {89, 92, 93, 93, 94}, s_4(2,q) <= floor(2.8*sqrt((q+1)*ln(q+1))+2) = {96, 99, 100, 101, 102} for q = 211, 223, 227, 229, 233 (a factor of 2 tighter than the typo in Theorem 1.6 eqs. (1.4)-(1.5)); for mu = 5, 6, Bartoli et al. 'Further results on multiple coverings of the farthest-off points' (Adv. Math. Commun. 10(3), 2016; arXiv:1506.00392, https://ar5iv.arxiv.org/html/1506.00392) gives Proposition 6.1(ii) l_mu(2,3,q) <= q + mu + 1 = {217..239} (Tables 2-3 cover mu=2 only for q <= 139 and Tables 4-5 cover mu >= 3 only for q <= 11), while combining Theorem 4.1 with known 1-saturating sets (Davydov-Marcugini-Pambianco, JCT-A 2003, l(2,3,q) <= 48..50) gives at best 144..152 (mu=5) and 178..187 (mu=6). Every cell in the bundle (58..63 for mu=2, 64..70 for mu=3, 69..75 for mu=4, 74..79 for mu=5, 79..82 for mu=6) strictly beats all of these bounds by 23 to 105+ points.",
+  "sources_checked": [
+    "https://arxiv.org/abs/1506.00392",
+    "https://ar5iv.arxiv.org/html/1506.00392",
+    "https://arxiv.org/abs/1505.01426",
+    "https://arxiv.org/html/1505.01426v3",
+    "https://arxiv.org/abs/1702.07939",
+    "https://arxiv.org/abs/1701.01379"
+  ]
+}
