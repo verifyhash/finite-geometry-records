@@ -1,0 +1,33 @@
+# Complete 31-arc in PG(2,107); one point per line as homogeneous coordinates x y z over F_107
+# q=107 size=31 (no 3 collinear; every point of PG(2,107) lies on a secant of the arc)
+1 0 0
+1 88 21
+1 78 5
+1 25 34
+1 83 61
+1 94 85
+1 42 64
+1 91 86
+1 106 59
+1 16 29
+1 61 7
+1 101 45
+1 26 98
+1 14 86
+1 79 5
+1 28 43
+1 36 36
+1 30 55
+1 58 10
+1 0 35
+1 90 56
+1 88 42
+1 101 23
+1 63 100
+1 94 51
+1 83 54
+1 100 61
+1 104 95
+1 87 77
+1 96 56
+1 35 90

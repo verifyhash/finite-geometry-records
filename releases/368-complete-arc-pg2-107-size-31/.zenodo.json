@@ -1,0 +1,21 @@
+{
+  "title": "A complete 31-arc in PG(2,107)",
+  "description": "An explicit complete (saturating) 31-arc in the Desarguesian projective plane PG(2,107), given as homogeneous coordinates over F_107, together with a zero-dependency exact verification script. This establishes t_2(2,107) <= 31, improving the previously smallest known size 32.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.14.0",
+  "license": {
+    "id": "MIT"
+  },
+  "upload_type": "dataset",
+  "keywords": [
+    "projective plane",
+    "complete arc",
+    "saturating set",
+    "PG(2,q)",
+    "finite geometry"
+  ]
+}

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "A complete 31-arc in PG(2,107)"
+authors:
+  - name: "VerifyHash"
+version: "1.14.0"
+doi: "10.5281/zenodo.25288613"
+date-released: "2026-12-16"
+license: MIT
+repository-code: "https://github.com/verifyhash/finite-geometry-records"
+url: "https://verifyhash.com"

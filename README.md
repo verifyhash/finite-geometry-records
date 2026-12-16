@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.14.0` | `2026-12-16T11:54:16Z` | **A complete 31-arc in PG(2,107)** | [`10.5281/zenodo.25288613`](https://doi.org/10.5281/zenodo.25288613) | [`releases/368-complete-arc-pg2-107-size-31/`](releases/368-complete-arc-pg2-107-size-31/) |
 | `v1.13.0` | `2026-12-15T10:21:30Z` | **New Upper Bounds on Binary Linear Radius-2 Covering Codes for Codimensions r=12 and r=14: l_2(12,2) <= 104 and l_2(14,2) <= 212** | [`10.5281/zenodo.25232721`](https://doi.org/10.5281/zenodo.25232721) | [`releases/293-record-binary-linear-covering-codes-r12-r14/`](releases/293-record-binary-linear-covering-codes-r12-r14/) |
 | `v1.12.0` | `2026-12-15T06:28:52Z` | **No three in line on the side-25 triangular grid: a(25) = 33** | [`10.5281/zenodo.25225562`](https://doi.org/10.5281/zenodo.25225562) | [`releases/296-triangular-grid-no-three-in-line-a234349-n25-exact/`](releases/296-triangular-grid-no-three-in-line-a234349-n25-exact/) |
 | `v1.11.0` | `2026-12-15T04:37:10Z` | **No three in line on the side-24 triangular grid: a(24) = 32** | [`10.5281/zenodo.25221967`](https://doi.org/10.5281/zenodo.25221967) | [`releases/291-triangular-grid-no-three-in-line-a234349-n24/`](releases/291-triangular-grid-no-three-in-line-a234349-n24/) |
