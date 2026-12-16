@@ -1,0 +1,20 @@
+# (1,2)-saturating 16-set in PG(2,27)
+# field GF(27): elements are integers 0..26 encoding sum a_i x^i with the primitive polynomial used in verify_saturating.py; for prime q this is Z_q
+# q=27 mu=2 n=16  (previous smallest known: 17)
+# one normalized homogeneous point (x0 x1 x2) per line
+1 0 13
+1 4 5
+1 4 26
+1 8 20
+1 11 5
+1 12 4
+1 12 23
+1 14 15
+1 15 18
+1 16 2
+1 16 23
+1 16 26
+1 18 13
+1 18 17
+1 20 3
+1 21 4

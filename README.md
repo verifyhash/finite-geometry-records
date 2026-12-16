@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.20.0` | `2026-12-16T16:20:58Z` | **Small (1,2)-saturating sets in PG(2,q) for q = 19, 25, 27, 29, 32, 37, 41, 43, 47, 49** | [`10.5281/zenodo.25299369`](https://doi.org/10.5281/zenodo.25299369) | [`releases/377-small-1-2-saturating-sets-pg2q-q19-49/`](releases/377-small-1-2-saturating-sets-pg2q-q19-49/) |
 | `v1.19.0` | `2026-12-16T15:48:12Z` | **Small minimal (1,2)-saturating sets in PG(2,q) for q = 31, 53, 59, 61, 67, 71, 73** | [`10.5281/zenodo.25298374`](https://doi.org/10.5281/zenodo.25298374) | [`releases/376-mu-saturating-sets-pg2q-mu2/`](releases/376-mu-saturating-sets-pg2q-mu2/) |
 | `v1.18.0` | `2026-12-16T14:42:17Z` | **A complete arc of size 58 in PG(2,307)** | [`10.5281/zenodo.25296037`](https://doi.org/10.5281/zenodo.25296037) | [`releases/374-complete-arc-pg2-307-size-58/`](releases/374-complete-arc-pg2-307-size-58/) |
 | `v1.17.0` | `2026-12-16T14:34:24Z` | **A complete arc of size 58 in PG(2,281)** | [`10.5281/zenodo.25295809`](https://doi.org/10.5281/zenodo.25295809) | [`releases/373-complete-arc-pg2-281-size-58/`](releases/373-complete-arc-pg2-281-size-58/) |

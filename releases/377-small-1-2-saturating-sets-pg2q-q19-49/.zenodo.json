@@ -1,0 +1,18 @@
+{
+  "title": "Small (1,2)-saturating sets in PG(2,q) for q = 19, 25, 27, 29, 32, 37, 41, 43, 47, 49",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.20.0",
+  "license": "MIT",
+  "upload_type": "dataset",
+  "keywords": [
+    "projective plane",
+    "saturating set",
+    "covering code",
+    "multiple covering of the farthest-off points",
+    "PG(2,q)"
+  ]
+}

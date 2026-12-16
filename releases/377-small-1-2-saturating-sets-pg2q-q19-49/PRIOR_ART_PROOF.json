@@ -1,0 +1,19 @@
+{
+  "verified_at_utc": "2026-12-16T16:20:58Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "D. Bartoli, A. A. Davydov, M. Giulietti, S. Marcugini, F. Pambianco, 'Further results on multiple coverings of the farthest-off points', arXiv:1506.00392 (2015) / Adv. Math. Commun. 10(3):613-632 (2016), Table 2 (https://arxiv.org/abs/1506.00392, https://doi.org/10.3934/amc.2016030): smallest known minimal (1,2)-saturating n-set sizes in PG(2,q) are q=19: 13, q=25: 17, q=27: 17, q=29: 19, q=32: 20, q=37: 23, q=41: 25, q=43: 25, q=47: 27, q=49: 29. Citation and literature checks through 2026 found no subsequent improvements to these (1,2)-saturating set sizes in PG(2,q).",
+  "sources_checked": [
+    "https://arxiv.org/abs/1506.00392",
+    "https://arxiv.org/src/1506.00392",
+    "https://doi.org/10.3934/amc.2016030",
+    "https://www.aimsciences.org/article/doi/10.3934/amc.2016030",
+    "https://doi.org/10.3934/amc.2015.9.63",
+    "https://arxiv.org/abs/1505.01426",
+    "https://arxiv.org/abs/1702.07939",
+    "https://arxiv.org/abs/1808.09301",
+    "https://arxiv.org/abs/1909.00207",
+    "https://arxiv.org/abs/2008.13459",
+    "https://arxiv.org/abs/2101.12722",
+    "https://arxiv.org/abs/2502.10223"
+  ]
+}

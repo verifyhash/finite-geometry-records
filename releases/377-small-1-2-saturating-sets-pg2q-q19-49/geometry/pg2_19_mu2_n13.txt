@@ -1,0 +1,17 @@
+# (1,2)-saturating 13-set in PG(2,19)
+# field GF(19): elements are integers 0..18 encoding sum a_i x^i with the primitive polynomial used in verify_saturating.py; for prime q this is Z_q
+# q=19 mu=2 n=13  (previous smallest known: 13)
+# one normalized homogeneous point (x0 x1 x2) per line
+1 1 9
+1 3 5
+1 4 1
+1 4 16
+1 7 1
+1 10 18
+1 11 6
+1 11 15
+1 14 7
+1 14 10
+1 14 11
+1 17 9
+1 18 1
