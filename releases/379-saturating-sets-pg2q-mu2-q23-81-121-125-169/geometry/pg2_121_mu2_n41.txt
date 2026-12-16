@@ -1,0 +1,45 @@
+# (1,2)-saturating set in PG(2,q): q=121 p=11 h=2 n=41 mu=2
+# GF(q) element codes: code a encodes sum_i digit_i(a,base p) * x^i ;
+# modulus: x^h = sum_i c_i x^i with the smallest code c (base-p digits) making x primitive.
+# one point per line: three homogeneous coordinates x y z (element codes)
+1 0 87
+1 0 91
+1 2 4
+1 8 8
+1 9 4
+1 13 66
+1 15 107
+1 17 28
+1 28 22
+1 33 104
+1 33 111
+1 35 55
+1 38 101
+1 40 65
+1 41 25
+1 42 97
+1 43 39
+1 47 79
+1 48 53
+1 49 19
+1 50 56
+1 52 35
+1 54 93
+1 58 7
+1 66 12
+1 68 55
+1 69 92
+1 74 7
+1 78 93
+1 80 35
+1 84 53
+1 85 79
+1 88 104
+1 89 39
+1 90 97
+1 91 25
+1 95 0
+1 100 119
+1 115 28
+1 117 107
+0 0 1

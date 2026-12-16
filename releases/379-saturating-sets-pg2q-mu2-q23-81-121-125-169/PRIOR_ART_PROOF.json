@@ -1,0 +1,23 @@
+{
+  "verified_at_utc": "2026-12-16T17:00:23Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Explicit published records in Bartoli, Davydov, Giulietti, Marcugini, Pambianco, 'Further results on multiple coverings of the farthest-off points', Adv. Math. Commun. 10(3):613-632 (2016), https://arxiv.org/abs/1506.00392 (https://ar5iv.arxiv.org/html/1506.00392): q=23 -> 15 (Table 2), q=81 -> 45 (Table 3), q=125 -> 67 (Table 3), plus Baer bound mu*(3*sqrt(q)-1) giving q=121 -> 64 and q=169 -> 76 (Prop. 6.2(iii)). Stronger derived/probabilistic upper bounds from Bartoli et al. (2015) https://arxiv.org/abs/1505.01426 Thm. 4.1 (non-constructive: q=121 -> 60, q=125 -> 61, q=169 -> 72) and doubling complete arcs from https://arxiv.org/abs/1312.2155 via Remark 3.4 of 1506.00392 (q=121 -> 60, q=125 -> 60) are all strictly beaten by the new explicit sizes 14, 32, 41, 41, 49.",
+  "sources_checked": [
+    "https://arxiv.org/abs/1506.00392",
+    "https://ar5iv.arxiv.org/html/1506.00392",
+    "https://arxiv.org/abs/1505.01426",
+    "https://ar5iv.arxiv.org/html/1505.01426",
+    "https://arxiv.org/abs/1312.2155",
+    "https://ar5iv.arxiv.org/html/1312.2155",
+    "https://arxiv.org/abs/0904.3835",
+    "https://ar5iv.arxiv.org/html/0904.3835",
+    "https://arxiv.org/abs/1702.07939",
+    "https://ar5iv.arxiv.org/html/1702.07939",
+    "https://arxiv.org/abs/1701.01379",
+    "https://ar5iv.arxiv.org/html/1701.01379",
+    "https://arxiv.org/abs/2101.12722",
+    "https://ar5iv.arxiv.org/html/2101.12722",
+    "https://api.semanticscholar.org/graph/v1/paper/DOI:10.3934/amc.2016030",
+    "https://api.semanticscholar.org/graph/v1/paper/DOI:10.3934/amc.2015.9.63"
+  ]
+}
