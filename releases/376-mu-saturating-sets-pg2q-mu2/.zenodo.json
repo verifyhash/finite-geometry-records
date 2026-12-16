@@ -1,0 +1,20 @@
+{
+  "title": "Small minimal (1,2)-saturating sets in PG(2,q) for q = 31, 53, 59, 61, 67, 71, 73",
+  "version": "1.19.0",
+  "license": "MIT",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "description": "Verified minimal (1,2)-saturating point sets in the projective plane PG(2,q) of sizes n = 17, 24, 26, 27, 28, 29, 30 for q = 31, 53, 59, 61, 67, 71, 73, each strictly smaller than the previously recorded smallest size (19, 31, 33, 35, 37, 39, 41). Equivalently these give short (2,2)-MCF codes of codimension 3. Includes a zero-dependency exact verification script.",
+  "keywords": [
+    "projective plane",
+    "saturating set",
+    "covering code",
+    "multiple covering of the farthest-off points",
+    "MCF code",
+    "finite geometry"
+  ]
+}

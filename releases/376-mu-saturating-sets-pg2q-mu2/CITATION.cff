@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below."
+title: "Small minimal (1,2)-saturating sets in PG(2,q) for q = 31, 53, 59, 61, 67, 71, 73"
+authors:
+  - name: "VerifyHash"
+    website: "https://verifyhash.com"
+    email: "hello@verifyhash.com"
+version: "1.19.0"
+date-released: "2026-12-16"
+license: MIT
+doi: "10.5281/zenodo.25298374"
+repository-code: "https://github.com/verifyhash/finite-geometry-records"

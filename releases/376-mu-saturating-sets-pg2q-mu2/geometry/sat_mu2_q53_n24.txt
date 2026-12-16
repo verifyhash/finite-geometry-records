@@ -1,0 +1,26 @@
+# (1,2)-saturating set in PG(2,53); q=53 mu=2 n=24
+# field GF(53); one projective point per line as homogeneous coords x y z over GF(53)
+1 0 46
+1 8 1
+1 10 2
+1 14 31
+1 23 52
+1 35 48
+1 38 23
+1 48 12
+1 16 36
+1 4 16
+1 5 13
+1 24 45
+1 0 5
+0 1 0
+1 30 34
+1 9 51
+1 2 8
+1 23 17
+1 42 38
+1 45 43
+1 11 15
+1 44 40
+1 2 3
+1 23 21

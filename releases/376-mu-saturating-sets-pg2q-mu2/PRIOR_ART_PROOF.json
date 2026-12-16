@@ -1,0 +1,20 @@
+{
+  "verified_at_utc": "2026-12-16T15:48:12Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "D. Bartoli, A. A. Davydov, M. Giulietti, S. Marcugini, F. Pambianco, 'Further results on multiple coverings of the farthest-off points', arXiv:1506.00392 (https://ar5iv.arxiv.org/html/1506.00392) / Advances in Mathematics of Communications 10(3):613-632, 2016 (https://doi.org/10.3934/amc.2016030), Table 2 (q=31: n=19) and Table 3 (q=53: n=31, q=59: n=33, q=61: n=35, q=67: n=37, q=71: n=39, q=73: n=41); probabilistic bound in arXiv:1505.01426 (https://ar5iv.arxiv.org/html/1505.01426) is strictly weaker across all seven q.",
+  "sources_checked": [
+    "https://ar5iv.arxiv.org/html/1506.00392",
+    "https://arxiv.org/abs/1506.00392",
+    "https://www.aimsciences.org/article/doi/10.3934/amc.2016030",
+    "https://ar5iv.arxiv.org/html/1505.01426",
+    "https://ar5iv.arxiv.org/html/1702.07939",
+    "https://arxiv.org/abs/1701.01379",
+    "https://api.opencitations.net/index/v2/citations/doi:10.3934/amc.2016030",
+    "https://api.opencitations.net/index/v2/citations/doi:10.3934/amc.2015.9.63",
+    "https://arxiv.org/abs/1909.00207",
+    "https://arxiv.org/abs/2101.12722",
+    "https://arxiv.org/abs/2502.10223",
+    "https://arxiv.org/abs/2511.02542",
+    "https://arxiv.org/abs/2609.16078"
+  ]
+}
