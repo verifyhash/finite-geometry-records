@@ -1,0 +1,12 @@
+{
+  "title": "A complete arc of size 58 in PG(2,281)",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.17.0",
+  "license": "MIT",
+  "upload_type": "dataset",
+  "description": "An explicit 58-point complete (saturating) arc in the Desarguesian projective plane PG(2,281), improving the previously published smallest known size 59 for t_2(2,281). Includes a zero-dependency exact verifier."
+}
