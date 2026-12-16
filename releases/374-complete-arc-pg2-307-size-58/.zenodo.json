@@ -1,0 +1,20 @@
+{
+  "title": "A complete arc of size 58 in PG(2,307)",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.18.0",
+  "license": "mit",
+  "keywords": [
+    "projective plane",
+    "complete arc",
+    "saturating set",
+    "PG(2,q)",
+    "finite geometry",
+    "t_2(2,q)"
+  ],
+  "description": "An explicit complete arc of size 58 in the projective plane PG(2,307), giving t_2(2,307) <= 58 and improving the prior smallest known size 62 (Davydov-Faina-Marcugini-Pambianco, arXiv:1312.2155, Table 4). Includes a zero-dependency exact verifier (arc condition plus full secant-cover of all 94557 plane points) with fail-closed mutation tests."
+}

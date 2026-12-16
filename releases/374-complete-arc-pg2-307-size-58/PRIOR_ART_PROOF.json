@@ -1,0 +1,17 @@
+{
+  "verified_at_utc": "2026-12-16T14:42:17Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "t_2(2,307) <= 62 in D. Bartoli, A.A. Davydov, G. Faina, A.A. Kreshchuk, S. Marcugini, F. Pambianco, 'Tables, bounds and graphics of the smallest known sizes of complete arcs in the plane PG(2,q) for all q<=160001 and sporadic q in the interval [160801...430007]' (arXiv:1312.2155v3, Table 4 & anc/dataTable4.csv, https://arxiv.org/abs/1312.2155; journal version J. Geom. 107(1):89-117, 2016, https://doi.org/10.1007/s00022-015-0277-z) and D. Bartoli's live complete-arc table (https://cage.ugent.be/~dbartoli/Tabella.html and https://cage.ugent.be/~dbartoli/307.html, listing t_2(307)=62).",
+  "sources_checked": [
+    "https://arxiv.org/abs/1312.2155",
+    "https://arxiv.org/e-print/1312.2155",
+    "https://cage.ugent.be/~dbartoli/Tabella.html",
+    "https://cage.ugent.be/~dbartoli/307.html",
+    "https://arxiv.org/abs/1404.0469",
+    "https://arxiv.org/abs/1405.5862",
+    "https://doi.org/10.1007/s00022-015-0277-z",
+    "https://arxiv.org/abs/1609.05657",
+    "https://arxiv.org/abs/1702.07939",
+    "https://api.github.com/users/verifyhash/repos"
+  ]
+}

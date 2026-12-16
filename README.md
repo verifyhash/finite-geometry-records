@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.18.0` | `2026-12-16T14:42:17Z` | **A complete arc of size 58 in PG(2,307)** | [`10.5281/zenodo.25296037`](https://doi.org/10.5281/zenodo.25296037) | [`releases/374-complete-arc-pg2-307-size-58/`](releases/374-complete-arc-pg2-307-size-58/) |
 | `v1.17.0` | `2026-12-16T14:34:24Z` | **A complete arc of size 58 in PG(2,281)** | [`10.5281/zenodo.25295809`](https://doi.org/10.5281/zenodo.25295809) | [`releases/373-complete-arc-pg2-281-size-58/`](releases/373-complete-arc-pg2-281-size-58/) |
 | `v1.16.0` | `2026-12-16T12:34:19Z` | **A complete 38-arc in the projective plane PG(2,163)** | [`10.5281/zenodo.25291016`](https://doi.org/10.5281/zenodo.25291016) | [`releases/370-smallest-complete-arc-pg2-163/`](releases/370-smallest-complete-arc-pg2-163/) |
 | `v1.15.0` | `2026-12-16T12:10:17Z` | **Complete arcs of size 30 in PG(2,113) and size 34 in PG(2,131)** | [`10.5281/zenodo.25289463`](https://doi.org/10.5281/zenodo.25289463) | [`releases/369-complete-arcs-pg2-113-size-30-pg2-131-size-34/`](releases/369-complete-arcs-pg2-113-size-30-pg2-131-size-34/) |
