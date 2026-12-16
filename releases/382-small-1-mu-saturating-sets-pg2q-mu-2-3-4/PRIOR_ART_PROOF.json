@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-12-16T20:54:30Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Bartoli, Davydov, Giulietti, Marcugini, Pambianco, 'Further results on multiple coverings of the farthest-off points', Adv. Math. Commun. 10 (2016) 613-632 (https://arxiv.org/abs/1506.00392, live HTML https://ar5iv.arxiv.org/html/1506.00392): Table 2 gives exact minima for mu=2, q=5 (6) and q=7 (8); Table 3 gives smallest known (1,2)-saturating sizes for prime q in [53,113] ranging from 31 (q=53) to 61 (q=113); Table 4 classifies mu=3,4 only for q<=9 (q=5: 8,9; q=7: 8,10), with general upper bound q+mu+1 (Prop. 6.1(ii)) and disjoint-union bound ell_mu(2,3,q) <= mu*ell(2,3,q) (Remark 3.4), which combined with complete-arc sizes in arXiv:1312.2155 (https://ar5iv.arxiv.org/html/1312.2155) and Table 2-3 implies derived upper bounds down to 25 (q=23, mu=3) through 94 (q=113, mu=3) and 78 (q=79, mu=4); probabilistic upper bounds in Bartoli et al. arXiv:1505.01426 (https://ar5iv.arxiv.org/html/1505.01426, Thm. 1.6) exceed q+mu+1 for all q<=113. Every one of the 67 new sets strictly beats all published and derived upper bounds.",
+  "sources_checked": [
+    "https://arxiv.org/abs/1506.00392",
+    "https://ar5iv.arxiv.org/html/1506.00392",
+    "https://ar5iv.arxiv.org/html/1505.01426",
+    "https://ar5iv.arxiv.org/html/1702.07939",
+    "https://ar5iv.arxiv.org/html/1701.01379",
+    "https://ar5iv.arxiv.org/html/1312.2155",
+    "https://arxiv.org/abs/1909.00207",
+    "https://arxiv.org/abs/2101.12722",
+    "https://arxiv.org/abs/2502.10223"
+  ]
+}
